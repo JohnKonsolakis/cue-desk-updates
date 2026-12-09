@@ -20,9 +20,9 @@ Installed copies update themselves; see [CHANGELOG.md](CHANGELOG.md) for what ch
 
 ## Checking a download
 
-Every release lists the SHA-256 checksum of each file in `SHA256SUMS`, signed with Cue Desk's release key
-(`SHA256SUMS.sig`; public keys in [keys/](keys/)). Releases are immutable: once published, their files can't be
-changed.
+Every release lists the SHA-256 checksum of each file in `SHA256SUMS`, and includes `manifest.json`, which records
+each file's size and checksum and is signed with Cue Desk's release key (public keys in [keys/](keys/)). Installed
+copies check that signature before updating. Releases are immutable: once published, their files can't be changed.
 
 ## Support and security
 
