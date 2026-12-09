@@ -1,39 +1,39 @@
 {
   "schema": 1,
   "product": "cue-desk",
-  "version": "1.0.0-beta.1",
+  "version": "1.0.0-beta.2",
   "channel": "beta",
   "date": "2026-12-09",
   "minShell": "1.0.0-beta.1",
-  "notes": "### Added\n- **Automatic updates** in the desktop app: new versions download in the background and start the next time you\n  open Cue Desk, never during a show. Settings › Updates chooses Stable or Beta versions, checks now, or restarts\n  into a downloaded version. Only updates signed by Cue Desk are installed; if a new version fails to start, Cue Desk\n  goes back to the one before.\n- **Version number** at the bottom of Settings.\n\n### Changed\n- **Version numbers**: Cue Desk now uses standard version numbers (MAJOR.MINOR.PATCH); this is the first, and\n  the first beta before version 1.0.0.",
+  "notes": "### Fixed\n- **Desktop app**: 1.0.0-beta.1 didn't start (\"Cannot find module './updater'\"): a part of the app was left out of\n  the installer. Install this version over it; your projects are kept.\n- **Privacy**: the desktop app no longer contacts Google for spell-check dictionaries; the update check is the\n  only connection it makes.",
   "app": {
-    "file": "cue-desk-1.0.0-beta.1.html",
+    "file": "cue-desk-1.0.0-beta.2.html",
     "size": 4600795,
-    "sha256": "2ca079cf5c3719b887e4a1890a4b0ce12af7fa45b22d634837d7854965e8cc88",
-    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.1/cue-desk-1.0.0-beta.1.html"
+    "sha256": "a86f7a31f2523ea49dbf5a2fd4b4eeb01814ef10589d89c9c3c851880792ceca",
+    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.2/cue-desk-1.0.0-beta.2.html"
   },
   "files": [
     {
-      "file": "Cue-Desk-1.0.0-beta.1-arm64.zip",
-      "size": 118933103,
-      "sha256": "7a6e3a4d8c75c13fceb3708d73b956f19f5f590fdb57a80c7c3d5246a5b4603d",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.1/Cue-Desk-1.0.0-beta.1-arm64.zip"
+      "file": "Cue-Desk-1.0.0-beta.2-arm64.zip",
+      "size": 118936534,
+      "sha256": "3b9525a4bfa8f206e648999cb2dc98c9446f45bcb97e9b909f0893bdc6b2f5ba",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.2/Cue-Desk-1.0.0-beta.2-arm64.zip"
     },
     {
-      "file": "cue-desk-1.0.0-beta.1.html",
+      "file": "cue-desk-1.0.0-beta.2.html",
       "size": 4600795,
-      "sha256": "2ca079cf5c3719b887e4a1890a4b0ce12af7fa45b22d634837d7854965e8cc88",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.1/cue-desk-1.0.0-beta.1.html"
+      "sha256": "a86f7a31f2523ea49dbf5a2fd4b4eeb01814ef10589d89c9c3c851880792ceca",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.2/cue-desk-1.0.0-beta.2.html"
     },
     {
-      "file": "cue-desk-rehearsal-1.0.0-beta.1.html",
+      "file": "cue-desk-rehearsal-1.0.0-beta.2.html",
       "size": 3564056,
-      "sha256": "431efa0a07b2af36e1464ea82ae2625d60067f7c0ab2f2baf5372f8acc797e58",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.1/cue-desk-rehearsal-1.0.0-beta.1.html"
+      "sha256": "e7c5900edea13bba7d36c948725d7890c41a9312307be58b29fcf2d456843251",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.2/cue-desk-rehearsal-1.0.0-beta.2.html"
     }
   ],
   "signature": {
     "keyId": "38852c864ac9223e",
-    "sig": "kmR2RfeEZoMfeaHwN4yH3wWGALqLwlnGLKBSkIK+lYNXbKGa8Ac3sO+b7X3TY/gn1JxHjxfwIZqiLrn9iYpjAg=="
+    "sig": "LIrVTkCOWdo/WzyTKw9esLQ20Q+O+YEzJwtFbRfixfGd+0ZYi5Pq73NGq1OFFOaWF4o2mNsqoBiqO933jR8mDw=="
   }
 }
