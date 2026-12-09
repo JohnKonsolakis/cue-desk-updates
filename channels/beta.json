@@ -1,39 +1,39 @@
 {
   "schema": 1,
   "product": "cue-desk",
-  "version": "1.0.0-beta.2",
+  "version": "1.0.0-beta.3",
   "channel": "beta",
-  "date": "2026-12-09",
-  "minShell": "1.0.0-beta.1",
-  "notes": "### Fixed\n- **Desktop app**: 1.0.0-beta.1 didn't start (\"Cannot find module './updater'\"): a part of the app was left out of\n  the installer. Install this version over it; your projects are kept.\n- **Privacy**: the desktop app no longer contacts Google for spell-check dictionaries; the update check is the\n  only connection it makes.",
+  "date": "2026-12-10",
+  "minShell": "1.0.0-beta.3",
+  "notes": "### Added\n- **Desktop app: licences and a free trial.** Without a licence the desktop app is **Basic**; a 14-day trial of\n  **Complete** can be started whenever you like, once per computer. A licence works offline, for good, on the computer\n  it was issued for. Nothing is ever switched off while the app is open. A licence includes updates until a date: later\n  versions aren't installed, and the installed one keeps working.\n- **Settings › Licence** (desktop app): start the trial, request a licence for this computer, activate it from the\n  licence file (or by double-clicking the file), see who it is licensed to and until when updates are included, or\n  remove it from this computer.\n\n### Changed\n- This version needs the new desktop installer: installed copies show **Get the new installer** in Settings ›\n  Updates instead of updating themselves.\n\n### Fixed\n- The desktop app no longer downloads a spell-check dictionary from Google each time it starts (Cue Desk is meant\n  to reach nothing but its update check).",
   "app": {
-    "file": "cue-desk-1.0.0-beta.2.html",
-    "size": 4600795,
-    "sha256": "a86f7a31f2523ea49dbf5a2fd4b4eeb01814ef10589d89c9c3c851880792ceca",
-    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.2/cue-desk-1.0.0-beta.2.html"
+    "file": "cue-desk-1.0.0-beta.3.html",
+    "size": 4607604,
+    "sha256": "f454260f919735bf61757e1cc32cd53a636cc29a3e502257f8f2fafd744746ad",
+    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.3/cue-desk-1.0.0-beta.3.html"
   },
   "files": [
     {
-      "file": "Cue-Desk-1.0.0-beta.2-arm64.zip",
-      "size": 118936534,
-      "sha256": "3b9525a4bfa8f206e648999cb2dc98c9446f45bcb97e9b909f0893bdc6b2f5ba",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.2/Cue-Desk-1.0.0-beta.2-arm64.zip"
+      "file": "Cue-Desk-1.0.0-beta.3-arm64.zip",
+      "size": 118942554,
+      "sha256": "3e24098aed2708785d8944339f7965da7361ca2175d9b5b436f2ad52385efda2",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.3/Cue-Desk-1.0.0-beta.3-arm64.zip"
     },
     {
-      "file": "cue-desk-1.0.0-beta.2.html",
-      "size": 4600795,
-      "sha256": "a86f7a31f2523ea49dbf5a2fd4b4eeb01814ef10589d89c9c3c851880792ceca",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.2/cue-desk-1.0.0-beta.2.html"
+      "file": "cue-desk-1.0.0-beta.3.html",
+      "size": 4607604,
+      "sha256": "f454260f919735bf61757e1cc32cd53a636cc29a3e502257f8f2fafd744746ad",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.3/cue-desk-1.0.0-beta.3.html"
     },
     {
-      "file": "cue-desk-rehearsal-1.0.0-beta.2.html",
-      "size": 3564056,
-      "sha256": "e7c5900edea13bba7d36c948725d7890c41a9312307be58b29fcf2d456843251",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.2/cue-desk-rehearsal-1.0.0-beta.2.html"
+      "file": "cue-desk-rehearsal-1.0.0-beta.3.html",
+      "size": 3570865,
+      "sha256": "ecf3d426a805022bce027398e1a9dbbaf19a821875f5960a8b044256e3029a99",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.3/cue-desk-rehearsal-1.0.0-beta.3.html"
     }
   ],
   "signature": {
     "keyId": "38852c864ac9223e",
-    "sig": "LIrVTkCOWdo/WzyTKw9esLQ20Q+O+YEzJwtFbRfixfGd+0ZYi5Pq73NGq1OFFOaWF4o2mNsqoBiqO933jR8mDw=="
+    "sig": "qbzDqaKJwf1psFq4GYIezaIqi2/915q5wkpbyzigAIoP92CbbD/5OyctuxDU2sQEjQVYS45qt689ART0mcPsCQ=="
   }
 }
