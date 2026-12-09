@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "product": "cue-desk",
+  "version": "1.0.0-beta.1",
+  "channel": "beta",
+  "date": "2026-12-09",
+  "minShell": "1.0.0-beta.1",
+  "notes": "### Added\n- **Automatic updates** in the desktop app: new versions download in the background and start the next time you\n  open Cue Desk, never during a show. Settings › Updates chooses Stable or Beta versions, checks now, or restarts\n  into a downloaded version. Only updates signed by Cue Desk are installed; if a new version fails to start, Cue Desk\n  goes back to the one before.\n- **Version number** at the bottom of Settings.\n\n### Changed\n- **Version numbers**: Cue Desk now uses standard version numbers (MAJOR.MINOR.PATCH); this is the first, and\n  the first beta before version 1.0.0.",
+  "app": {
+    "file": "cue-desk-1.0.0-beta.1.html",
+    "size": 4600795,
+    "sha256": "2ca079cf5c3719b887e4a1890a4b0ce12af7fa45b22d634837d7854965e8cc88",
+    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.1/cue-desk-1.0.0-beta.1.html"
+  },
+  "files": [
+    {
+      "file": "Cue-Desk-1.0.0-beta.1-arm64.zip",
+      "size": 118933103,
+      "sha256": "7a6e3a4d8c75c13fceb3708d73b956f19f5f590fdb57a80c7c3d5246a5b4603d",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.1/Cue-Desk-1.0.0-beta.1-arm64.zip"
+    },
+    {
+      "file": "cue-desk-1.0.0-beta.1.html",
+      "size": 4600795,
+      "sha256": "2ca079cf5c3719b887e4a1890a4b0ce12af7fa45b22d634837d7854965e8cc88",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.1/cue-desk-1.0.0-beta.1.html"
+    },
+    {
+      "file": "cue-desk-rehearsal-1.0.0-beta.1.html",
+      "size": 3564056,
+      "sha256": "431efa0a07b2af36e1464ea82ae2625d60067f7c0ab2f2baf5372f8acc797e58",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.1/cue-desk-rehearsal-1.0.0-beta.1.html"
+    }
+  ],
+  "signature": {
+    "keyId": "38852c864ac9223e",
+    "sig": "kmR2RfeEZoMfeaHwN4yH3wWGALqLwlnGLKBSkIK+lYNXbKGa8Ac3sO+b7X3TY/gn1JxHjxfwIZqiLrn9iYpjAg=="
+  }
+}
