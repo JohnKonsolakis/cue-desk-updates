@@ -1,39 +1,33 @@
 {
   "schema": 1,
   "product": "cue-desk",
-  "version": "1.0.0-beta.3",
+  "version": "1.0.0-beta.5",
   "channel": "beta",
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "minShell": "1.0.0-beta.3",
-  "notes": "### Added\n- **Desktop app: licences and a free trial.** Without a licence the desktop app is **Basic**; a 14-day trial of\n  **Complete** can be started whenever you like, once per computer. A licence works offline, for good, on the computer\n  it was issued for. Nothing is ever switched off while the app is open. A licence includes updates until a date: later\n  versions aren't installed, and the installed one keeps working.\n- **Settings › Licence** (desktop app): start the trial, request a licence for this computer, activate it from the\n  licence file (or by double-clicking the file), see who it is licensed to and until when updates are included, or\n  remove it from this computer.\n\n### Changed\n- This version needs the new desktop installer: installed copies show **Get the new installer** in Settings ›\n  Updates instead of updating themselves.\n\n### Fixed\n- The desktop app no longer downloads a spell-check dictionary from Google each time it starts (Cue Desk is meant\n  to reach nothing but its update check).",
+  "notes": "### Added\n- **Hide crossed-out lines**: a button beside the script zoom hides them: they disappear and each page gets shorter, while page numbers and page breaks stay as printed. Crossed-out suggestions from rehearsal that are still waiting for a decision stay visible. The setting is remembered, and the rehearsal file has it too.\n- Themes tab: a + New theme tile after the last theme adds a theme in one click.\n\n### Changed\n- The Audio Panel now rises gently into place when it opens and sinks away when it closes, instead of appearing and disappearing abruptly.\n- The divider between the script and the timeline can now be dragged from its left side (the script map's edge) as well as its right.\n- Cues tab: the progress bar fills from the left as cues are done.\n- Cues tab: scene labels read \"Sc. 1\" and are thinner, so a scene with one cue is no taller than its row.\n- The Changes tab appears only when there is something to compare, after a newer draft of the script is loaded.\n- The explanation line at the bottom of the timeline is gone, leaving more room for the timeline.\n- The Highlight button shows a small dot in the current colour instead of a drop-down arrow; click the dot to change the colour.\n- The top bar's Load audio… button is gone (it is in the File menu); right-click the Audio Panel button to load audio straight away.\n- File menu: the trigger list is now the last item, named \"Export trigger list…\".\n\n### Fixed\n- Dropping a file into the Audio Panel now always lands where the tip said, even if the panel re-fitted its zoom during the drag.\n- Switching between light and dark now changes every part of the window at the same moment, with one soft fade, instead of some panels lagging behind.\n- Stop all with nothing playing now says that no audio is playing, instead of saying it stopped everything.",
   "app": {
-    "file": "cue-desk-1.0.0-beta.3.html",
-    "size": 4607604,
-    "sha256": "f454260f919735bf61757e1cc32cd53a636cc29a3e502257f8f2fafd744746ad",
-    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.3/cue-desk-1.0.0-beta.3.html"
+    "file": "cue-desk-1.0.0-beta.5.html",
+    "size": 4627991,
+    "sha256": "883d7f2f633ea4007f9d883769f7875b72f6d9274f9ff4f2434e2019fefcd8ae",
+    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.5/cue-desk-1.0.0-beta.5.html"
   },
   "files": [
     {
-      "file": "Cue-Desk-1.0.0-beta.3-arm64.zip",
-      "size": 118942554,
-      "sha256": "3e24098aed2708785d8944339f7965da7361ca2175d9b5b436f2ad52385efda2",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.3/Cue-Desk-1.0.0-beta.3-arm64.zip"
+      "file": "cue-desk-1.0.0-beta.5.html",
+      "size": 4627991,
+      "sha256": "883d7f2f633ea4007f9d883769f7875b72f6d9274f9ff4f2434e2019fefcd8ae",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.5/cue-desk-1.0.0-beta.5.html"
     },
     {
-      "file": "cue-desk-1.0.0-beta.3.html",
-      "size": 4607604,
-      "sha256": "f454260f919735bf61757e1cc32cd53a636cc29a3e502257f8f2fafd744746ad",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.3/cue-desk-1.0.0-beta.3.html"
-    },
-    {
-      "file": "cue-desk-rehearsal-1.0.0-beta.3.html",
-      "size": 3570865,
-      "sha256": "ecf3d426a805022bce027398e1a9dbbaf19a821875f5960a8b044256e3029a99",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.3/cue-desk-rehearsal-1.0.0-beta.3.html"
+      "file": "cue-desk-rehearsal-1.0.0-beta.5.html",
+      "size": 3591252,
+      "sha256": "f665f571a141f0684a2e49efa0fe3745dd8d6092f0983e5ef3aaad6193b622ce",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.5/cue-desk-rehearsal-1.0.0-beta.5.html"
     }
   ],
   "signature": {
     "keyId": "38852c864ac9223e",
-    "sig": "qbzDqaKJwf1psFq4GYIezaIqi2/915q5wkpbyzigAIoP92CbbD/5OyctuxDU2sQEjQVYS45qt689ART0mcPsCQ=="
+    "sig": "jndUp7LZRoSntuN4/Ezq+5QtgjNUXjd/mW/JA7h0h9IpS1Wqj20HISUxFVmo8zQc/GToQGWBzQtTPUpoejIEBw=="
   }
 }
