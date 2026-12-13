@@ -4,6 +4,44 @@ What changed in each version of Cue Desk, newest first. Format: [Keep a Changelo
 versions: [Semantic Versioning 2.0.0](https://semver.org/) (MAJOR.MINOR.PATCH: a new MAJOR changes something you
 rely on, a new MINOR adds features, a new PATCH fixes things).
 
+## [1.0.0-beta.6] - 2026-12-13
+
+### Added
+- A new Settings window: sections down the side with a search box, each setting on its own card with a short explanation. New in it: show or hide the small diamonds beside stage directions; edit the cue status stages in place (rename, recolour, drag to reorder, mark which count as done); delivery steps for all projects, which every project follows unless you give it its own list (a copy of the default to change freely); the default music cue colour; how often automatic versions are kept; and whether undo may go back into earlier sessions.
+- A save notice beside Undo/Redo: "All changes saved" appears only when your latest change is really saved (in the app, and in the project file when there is one). Otherwise it says "Saving…", or "Not saved" with what to do.
+- Project files (desktop app): the first ⌘S asks where to create the project's .cuedesk file, and from then on every change is written into it about a second later. Opening a .cuedesk makes it the project's file. A later ⌘S saves at once and keeps a version; ⌘⇧S is Save As…. If the file was changed outside Cue Desk or deleted, Cue Desk asks before writing. In a browser, ⌘S downloads the project file and keeps a version.
+- Autosaves (desktop app): every minute you work, Cue Desk keeps a complete copy of the open project, script included, in a folder on your computer, and one more when you close the app. It keeps every copy from the last hour, one an hour for a day and one a day for 30 days, and keeps nothing new while you're away, so good copies are never pushed out. File › Autosaves… lists them with what changed: open one as a separate copy, restore it into the project (Undo goes back), or show it in Finder. The folder can be changed. Needs the new installer.
+- Bookmarks: right-click a line › Bookmark below… to mark where a session stopped ("Reading", "Implementation"…). Each name has one bookmark, in its own colour: placing it again moves it. It shows as a dashed line with its name and date on the script, on the timeline and in Rehearse's GO list, and in the rehearsal file. Right-click it to change its colour or remove it. Tier 2 Next and up.
+- File › Export rehearsal file…: send the show to people without Cue Desk. Tick the rehearsal file, the show with its audio and a short how-to-open note, and save them as one .zip, a folder (desktop app) or separate files; your choices are remembered. The desktop app includes the rehearsal file and keeps it up to date with each update.
+- Rehearsal file: suggest a music cue, stinger or sound effect. Pick the lines, right-click and choose "Suggest a cue…", choose what it is and write a note; ⌘-drag the ends of its dashed band to change its lines. It goes to the show's owner with your notes, shows dashed on their script, and waits in their Feedback tab, where ✓ adds it (numbered, with your note signed by you) and ✕ drops it.
+- Rehearsal file: the script map beside the script now works as in Cue Desk: click it to jump, drag it to move through the script.
+- Rehearsal file: click anywhere on the thin timeline to go to that place in the script, or drag along it to scrub through the script.
+- Rehearsal file: the show owner's inserted lines can be edited or removed (right-click them, or the line menu), like their overwrites. Each change goes to the owner as a suggestion to accept or decline.
+- Settings › Cue washes: switch off the washes over the script to see just the cue bars beside the text, as in Export script.
+- Deleting a cue or SFX that has audio in it now asks first; Undo still brings both back.
+- Export script: a zoom for the preview, up to one page across the full width; click a page to see it full width.
+- **Export script** (File menu, Tier 2 Next and up): the script as a PDF that looks like the script in the app, GO tags on their exact words with their delays, cue and SFX bars with their numbers, and the scene on every page; with a live preview of every page. Choose what goes on it (GO markers, music cues and SFX, highlights, scene labels, comments) and whether crossed-out lines are shown or hidden; hidden lines can leave a gap, close up within each page, or reflow onto fewer pages, with the original page breaks marked or numbered afresh. Your choices are remembered.
+
+### Fixed
+- Rehearsal file: click a line and drag over others, up or down, to pick them all, as in Cue Desk.
+- A save that fails (for example when the app's storage is full) now shows a warning instead of failing silently. The desktop app writes your last change to disk when you close or quit it.
+- Opening a project's file again no longer replaces newer work kept in the app: when the two differ, Cue Desk asks which to open (the newer one is the default) or opens the file as a separate copy. If you open the file over it, the app's copy is kept as a version first.
+- Opening and closing the Audio Panel is one smooth motion: the script and timeline now move with the panel instead of jumping first.
+- Double-clicking the rehearsal file (or the app's page file) to open it in a web browser showed a broken, unlocked page with garbled text. It now opens properly, the same on every computer.
+- Rehearsal file: the GO list scrolls freely on its own, and follows the script again as soon as the script moves, even a little (it used to wait, and landed in the wrong place when the list was zoomed).
+- Export script: reflowed layouts no longer leave small gaps where the original pages join.
+- The desktop app opened empty instead of with your projects whenever they were made from the same script as an old sample. It now asks when it starts: **Open your last project?** shows its name and when you last saved it; choose Open or Not now. A file you open by double-clicking goes straight in.
+- The Highlight colour dot sits level with the button's text, and shows the colour (yellow to start) as soon as the app opens.
+
+### Changed
+- Undo stops at the start of each session: your undo history from earlier sessions is kept, but ⌘Z asks before going back into it.
+- Rehearsal file: the top bar now has two rows, laid out like Cue Desk's: light/dark, the show, undo and redo, Open another show, Stop all, Notes, Help and Settings on top; search, where you are, Audio Panel and Timeline below. A new Settings window holds your name, cue washes, crossed-out lines, the thin timeline and the tour.
+- A sound effect that runs over several lines now looks like a music cue on the script page: a band in its colour beside the script (over any music cue band it shares lines with) and a soft wash over its lines, instead of a line under each one. ⌘-drag either end of the band on the script page, or ⌘-drag down from a one-line sound effect's label to stretch it.
+- Typing new or overwritten lines: a speaker line is now written `*NAME* words` (was `-NAME- words`), and a whole line written between double dashes (`--words--`) is crossed out. The help under the box explains each form with an example. Works in every tier and in the rehearsal file.
+- Export script: pages are always on white paper (in dark mode too) and fill the paper's width.
+- The Audio Panel now rolls up from the bottom edge and back down, without fading.
+- Theme chips, zoom and Follow are shown to start with; the app remembers if you switch them off.
+
 ## [1.0.0-beta.5] - 2026-12-12
 
 ### Added
