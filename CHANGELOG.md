@@ -4,6 +4,50 @@ What changed in each version of Cue Desk, newest first. Format: [Keep a Changelo
 versions: [Semantic Versioning 2.0.0](https://semver.org/) (MAJOR.MINOR.PATCH: a new MAJOR changes something you
 rely on, a new MINOR adds features, a new PATCH fixes things).
 
+## [1.0.0-beta.8] - 2026-12-15
+
+### Changed
+- Stage panel: the characters in its default view are cards (token, name, how many moves they are in and the first one) instead of colour squares over the names.
+- Stage panel: a lighter look, with hairline zones and plain labels, a quiet audience edge instead of the black bar, the move's label in its colour, and softer history cards.
+- Stage: a margin picture's number moves to a free corner so it never covers a character, and is left out when no corner is free.
+- Stage: margin pictures sit on white cards with a soft shadow and a ring in their move's colour, so they stand out in light mode; their number is a coloured badge.
+- Stage: each move has its own colour, shared by its tag, underline, leader and margin picture. Leaders are solid lines that run in their own lanes, so moves close together never share a line, and hovering a move fades the others.
+- Editions: what was Complete is now called Audio; Complete is Audio plus the coming Stage module, and Stage (Next plus Stage) is its own edition. Existing licences keep exactly what they had.
+- Search: matches are amber and the current one is orange and pulses twice, in light and dark mode, so it is easy to spot. Searching ignores accents and case (παιδι finds παιδί) and treats final ς as σ.
+
+### Fixed
+- The Stage Panel button shows its icon, like Audio Panel.
+- Rehearsal file: the Stage Panel button is always there for a script show; if the show has no staging yet, the panel says who sets it up.
+- Rehearsal file: the light/dark button showed the sun and the moon at once; it now shows the one for the current mode.
+- Dark mode: words found with the search box are highlighted on the script again (the highlight turned light on the white page).
+- Dark mode: the box around the standing-by GO's word, the reading line, deleted-line marks and selected cue bands keep their light-mode colours on the script page, which stays light, so they are easy to see again.
+
+### Added
+- Audio panel: lanes of your own, as in the approved design. "+ Lane" (beside Snap) puts every clip on Lane 1; more lanes are added at the foot of the Lanes column, named by double-clicking, and moved or removed from their ⋯ menu. Drag a clip (or its grip) onto another lane. Each clip shows the GO that starts it; a GO that starts clips while another plays on gets a bold line in their colour; a cross-fade between lanes is drawn as a dashed link with its GO and length; during a test GO run, clips whose GO hasn't come yet are hollow. Loaded audio is a panel button, dark when open, showing how many files are not on a clip.
+- Script: at high zoom a slim scrollbar appears along the bottom of the script, so wide pages can be scrolled sideways with a mouse too (rehearsal file too).
+- Settings: Stage picture shows the imported picture of the set or only its zones, in the Stage panel and the margin pictures (rehearsal file too).
+- Settings: Audience edge in margin pictures (off by default) adds a quiet audience edge to the small stage pictures beside the script, in the rehearsal file too.
+- Stage set-up: while you drag a zone, pink guides show what it lines up with and the gaps in pixels on each side, like Figma. Zones snap to the stage's centre line and to mirror positions of other zones, for symmetry; hold ⌥/Alt to place freely.
+- Stage: drag the handle in the middle of a move's arrow to bend it (around furniture, along a wall); double-click it to straighten. Bends show in the margin pictures, carry into a new entry, and can be suggested from the rehearsal file.
+- Script zoom bar: two buttons beside the crossed-out one hide the staging (move tags, leaders and margin pictures) and the audio (cues, GOs, sound effects, markers) on the script, and show them again. Also in the rehearsal file.
+- Settings: zone names (none, short or full) and zone lines in the stage's margin pictures, also in the rehearsal file. Each zone gets a short name in Stage › Set up, made from its name unless you type your own.
+- Stage: ⌘-drag (Ctrl-drag) a move's tag onto another word to move it; the word is boxed as you drag, like a GO marker. In the rehearsal file this works on your own suggested moves.
+- Settings › Margin pictures: Small, Medium or Large stage pictures beside the script (in the rehearsal file too).
+- Stage set-up: a 4-zone preset (Up and Down, Right and Left).
+- Stage: right-click a line and choose Stage move here to add a move on the word you clicked; in the rehearsal file, Suggest a stage move here.
+- Settings › Script › Character names: plain, in each character’s staging colour, or colour and a soft band beside their lines. Your own view setting, in the rehearsal file too.
+- Rehearsal file: the staging shows (pictures beside the page, a Stage Panel button), and moves can be suggested: a change to a move (drag the characters) or a new move on a word. They go with your notes and arrive in Cue Desk under Feedback › Stage, each with ✓ / ✕, and Accept all.
+- Stage: moves on words. + Move in the Stage panel, then click the word that starts it. Each move gets a small stage picture beside the page, joined to its word; click it to open the move in the Stage panel, drag the characters to where they go (a dashed ring shows where they were), and keep one history entry per rehearsal (+ New entry copies the latest).
+- Stage (first part): a Stage Panel beside the Audio Panel. Set up the stage once per project in its own window: a bird's-eye picture of the set (drop it in and crop it), or no picture at all; zones from a preset or your own, moved and stretched by hand with gentle snapping, each renamed as you like; and the characters (taken from the script's speakers). Moves on the script come next.
+- Feedback tab: rehearsal notes are split into Script, Audio and Stage sub-tabs, each with its own count and an Accept all that takes everything in that section in one undo step.
+- Audio panel: ↓ Fade… (or right-click a clip) adds two GOs that QLab can play: fade the music down while it keeps playing silently and bring it back up where the music has got to, or fade it out and pause it and resume it later from where it paused. Removing one removes its pair.
+- Audio panel: click a clip to pick it, Shift-click to add more, or drag a box across the empty lanes; a plain click on the empty lanes still moves the playhead.
+- Audio panel: ⇄ Synced crossfade is always in the toolbar (greyed until two clips are picked, and in the right-click menu). The second clip's audio becomes a version of the first cue: both start together and a new GO cross-fades to it at the same point in the music.
+- Rehearsal file: lines you crossed out can now be suggested back (right-click › Suggest bringing it back). They show blue and readable there, travel with the rehearsal notes, and in Cue Desk ✓ brings the lines back while ✕ keeps them crossed out.
+- Rehearsal file: a full screen button in the top bar (or press F), like a video on YouTube. Inside a page that doesn't allow it, it says to open the file in its own browser tab.
+- Rehearsal file: drag either edge of the script map to make the GO list wider or narrower, as in Cue Desk; the width is remembered on that computer.
+- ⌘⇧O (Ctrl+Shift+O on Windows) reopens the project you closed last, like reopening a closed browser tab.
+
 ## [1.0.0-beta.7] - 2026-12-14
 
 ### Added
