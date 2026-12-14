@@ -4,6 +4,28 @@ What changed in each version of Cue Desk, newest first. Format: [Keep a Changelo
 versions: [Semantic Versioning 2.0.0](https://semver.org/) (MAJOR.MINOR.PATCH: a new MAJOR changes something you
 rely on, a new MINOR adds features, a new PATCH fixes things).
 
+## [1.0.0-beta.7] - 2026-12-14
+
+### Added
+- Cue Sheets: Refresh from project pulls the sent cues again from the picture project. Rows you haven't changed update on their own; rows you edited are listed with the old and new values, a tick each to choose; a cue deleted from the project keeps its row, marked "not in project". Credits and splits are never changed.
+- Cue Sheets: cues waiting in a sheet's "Sent, not placed" tray can be placed (in timecode order, remembering their cue) or dismissed one by one, or all placed at once, by someone with Cue Sheets.
+- Cue Sheets: File › Send to cue sheet… in a picture project sends the selected cues, or an episode's, to that episode's cue sheet (made the first time, with the programme and timecode from the project). With Cue Sheets the cues are placed in timecode order and remember their cue; without it they wait in the sheet's "Sent, not placed" tray with who sent them. Cues already on the sheet are left alone.
+
+### Changed
+- Saving a project to a file (⌘S, Save As…, or opening a .cuedesk) now names the project and its tab after the file.
+- Timeline toolbar: the zoom works like the script's (− 100% +; click the number to reset), Follow is a small icon (a page with a line and an arrow), and the estimate/actual legend is gone.
+- Drop-down lists open in Cue Desk's own menu style instead of the system's pop-up.
+- Rehearse: the scene bands in the GO list say "Sc. 4" and are thinner, in Cue Desk and the rehearsal file.
+- Audio Panel: drag the right edge of Loaded audio to widen it, so long file names fit (it remembers the width); hovering a name shows it in full.
+- Desktop app on Mac: if Cue Desk isn't in your Applications folder, it offers to move itself there, so macOS asks for folder access once instead of at every launch.
+
+### Fixed
+- Switching between light and dark now changes every part of the window at the same moment.
+- Settings: scrolling to the bottom marks About in the side column; the Done button no longer covers the settings.
+
+### Removed
+- The ring-out band and its drag handle are gone from the script: a cue that fades out now fades its colour at the Out GO, and the GO tag still shows the fade time.
+
 ## [1.0.0-beta.6] - 2026-12-13
 
 ### Added
@@ -124,6 +146,10 @@ Withdrawn: the desktop app did not start. Use 1.0.0-beta.2.
 - **Version numbers**: Cue Desk now uses standard version numbers (MAJOR.MINOR.PATCH); this is the first, and
   the first beta before version 1.0.0.
 
+[1.0.0-beta.7]: https://github.com/JohnKonsolakis/cue-desk-updates/releases/tag/v1.0.0-beta.7
+[1.0.0-beta.6]: https://github.com/JohnKonsolakis/cue-desk-updates/releases/tag/v1.0.0-beta.6
+[1.0.0-beta.5]: https://github.com/JohnKonsolakis/cue-desk-updates/releases/tag/v1.0.0-beta.5
+[1.0.0-beta.4]: https://github.com/JohnKonsolakis/cue-desk-updates/releases/tag/v1.0.0-beta.4
 [1.0.0-beta.3]: https://github.com/JohnKonsolakis/cue-desk-updates/releases/tag/v1.0.0-beta.3
 [1.0.0-beta.2]: https://github.com/JohnKonsolakis/cue-desk-updates/releases/tag/v1.0.0-beta.2
 [1.0.0-beta.1]: https://github.com/JohnKonsolakis/cue-desk-updates/releases/tag/v1.0.0-beta.1

@@ -1,51 +1,33 @@
 {
   "schema": 1,
   "product": "cue-desk",
-  "version": "1.0.0-beta.6",
+  "version": "1.0.0-beta.7",
   "channel": "beta",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "minShell": "1.0.0-beta.3",
-  "notes": "### Added\n- A new Settings window: sections down the side with a search box, each setting on its own card with a short explanation. New in it: show or hide the small diamonds beside stage directions; edit the cue status stages in place (rename, recolour, drag to reorder, mark which count as done); delivery steps for all projects, which every project follows unless you give it its own list (a copy of the default to change freely); the default music cue colour; how often automatic versions are kept; and whether undo may go back into earlier sessions.\n- A save notice beside Undo/Redo: \"All changes saved\" appears only when your latest change is really saved (in the app, and in the project file when there is one). Otherwise it says \"Saving…\", or \"Not saved\" with what to do.\n- Project files (desktop app): the first ⌘S asks where to create the project's .cuedesk file, and from then on every change is written into it about a second later. Opening a .cuedesk makes it the project's file. A later ⌘S saves at once and keeps a version; ⌘⇧S is Save As…. If the file was changed outside Cue Desk or deleted, Cue Desk asks before writing. In a browser, ⌘S downloads the project file and keeps a version.\n- Autosaves (desktop app): every minute you work, Cue Desk keeps a complete copy of the open project, script included, in a folder on your computer, and one more when you close the app. It keeps every copy from the last hour, one an hour for a day and one a day for 30 days, and keeps nothing new while you're away, so good copies are never pushed out. File › Autosaves… lists them with what changed: open one as a separate copy, restore it into the project (Undo goes back), or show it in Finder. The folder can be changed. Needs the new installer.\n- Bookmarks: right-click a line › Bookmark below… to mark where a session stopped (\"Reading\", \"Implementation\"…). Each name has one bookmark, in its own colour: placing it again moves it. It shows as a dashed line with its name and date on the script, on the timeline and in Rehearse's GO list, and in the rehearsal file. Right-click it to change its colour or remove it. Tier 2 Next and up.\n- File › Export rehearsal file…: send the show to people without Cue Desk. Tick the rehearsal file, the show with its audio and a short how-to-open note, and save them as one .zip, a folder (desktop app) or separate files; your choices are remembered. The desktop app includes the rehearsal file and keeps it up to date with each update.\n- Rehearsal file: suggest a music cue, stinger or sound effect. Pick the lines, right-click and choose \"Suggest a cue…\", choose what it is and write a note; ⌘-drag the ends of its dashed band to change its lines. It goes to the show's owner with your notes, shows dashed on their script, and waits in their Feedback tab, where ✓ adds it (numbered, with your note signed by you) and ✕ drops it.\n- Rehearsal file: the script map beside the script now works as in Cue Desk: click it to jump, drag it to move through the script.\n- Rehearsal file: click anywhere on the thin timeline to go to that place in the script, or drag along it to scrub through the script.\n- Rehearsal file: the show owner's inserted lines can be edited or removed (right-click them, or the line menu), like their overwrites. Each change goes to the owner as a suggestion to accept or decline.\n\n### Fixed\n- Rehearsal file: click a line and drag over others, up or down, to pick them all, as in Cue Desk.\n- A save that fails (for example when the app's storage is full) now shows a warning instead of failing silently. The desktop app writes your last change to disk when you close or quit it.\n- Opening a project's file again no longer replaces newer work kept in the app: when the two differ, Cue Desk asks which to open (the newer one is the default) or opens the file as a separate copy. If you open the file over it, the app's copy is kept as a version first.\n- Opening and closing the Audio Panel is one smooth motion: the script and timeline now move with the panel instead of jumping first.\n- Double-clicking the rehearsal file (or the app's page file) to open it in a web browser showed a broken, unlocked page with garbled text. It now opens properly, the same on every computer.\n- Rehearsal file: the GO list scrolls freely on its own, and follows the script again as soon as the script moves, even a little (it used to wait, and landed in the wrong place when the list was zoomed).\n- Export script: reflowed layouts no longer leave small gaps where the original pages join.\n- The desktop app opened empty instead of with your projects whenever they were made from the same script as an old sample. It now asks when it starts: **Open your last project?** shows its name and when you last saved it; choose Open or Not now. A file you open by double-clicking goes straight in.\n- The Highlight colour dot sits level with the button's text, and shows the colour (yellow to start) as soon as the app opens.\n\n### Changed\n- Undo stops at the start of each session: your undo history from earlier sessions is kept, but ⌘Z asks before going back into it.\n- Rehearsal file: the top bar now has two rows, laid out like Cue Desk's: light/dark, the show, undo and redo, Open another show, Stop all, Notes, Help and Settings on top; search, where you are, Audio Panel and Timeline below. A new Settings window holds your name, cue washes, crossed-out lines, the thin timeline and the tour.\n- A sound effect that runs over several lines now looks like a music cue on the script page: a band in its colour beside the script (over any music cue band it shares lines with) and a soft wash over its lines, instead of a line under each one. ⌘-drag either end of the band on the script page, or ⌘-drag down from a one-line sound effect's label to stretch it.\n- Typing new or overwritten lines: a speaker line is now written `*NAME* words` (was `-NAME- words`), and a whole line written between double dashes (`--words--`) is crossed out. The help under the box explains each form with an example. Works in every tier and in the rehearsal file.\n- Export script: pages are always on white paper (in dark mode too) and fill the paper's width.\n- The Audio Panel now rolls up from the bottom edge and back down, without fading.\n- Theme chips, zoom and Follow are shown to start with; the app remembers if you switch them off.\n\n### Added\n- Settings › Cue washes: switch off the washes over the script to see just the cue bars beside the text, as in Export script.\n- Deleting a cue or SFX that has audio in it now asks first; Undo still brings both back.\n- Export script: a zoom for the preview, up to one page across the full width; click a page to see it full width.\n- **Export script** (File menu, Tier 2 Next and up): the script as a PDF that looks like the script in the app, GO tags on their exact words with their delays, cue and SFX bars with their numbers, and the scene on every page; with a live preview of every page. Choose what goes on it (GO markers, music cues and SFX, highlights, scene labels, comments) and whether crossed-out lines are shown or hidden; hidden lines can leave a gap, close up within each page, or reflow onto fewer pages, with the original page breaks marked or numbered afresh. Your choices are remembered.",
+  "notes": "### Added\n- Cue Sheets: Refresh from project pulls the sent cues again from the picture project. Rows you haven't changed update on their own; rows you edited are listed with the old and new values, a tick each to choose; a cue deleted from the project keeps its row, marked \"not in project\". Credits and splits are never changed.\n- Cue Sheets: cues waiting in a sheet's \"Sent, not placed\" tray can be placed (in timecode order, remembering their cue) or dismissed one by one, or all placed at once, by someone with Cue Sheets.\n- Cue Sheets: File › Send to cue sheet… in a picture project sends the selected cues, or an episode's, to that episode's cue sheet (made the first time, with the programme and timecode from the project). With Cue Sheets the cues are placed in timecode order and remember their cue; without it they wait in the sheet's \"Sent, not placed\" tray with who sent them. Cues already on the sheet are left alone.\n\n### Changed\n- Saving a project to a file (⌘S, Save As…, or opening a .cuedesk) now names the project and its tab after the file.\n- Timeline toolbar: the zoom works like the script's (− 100% +; click the number to reset), Follow is a small icon (a page with a line and an arrow), and the estimate/actual legend is gone.\n- Drop-down lists open in Cue Desk's own menu style instead of the system's pop-up.\n- Rehearse: the scene bands in the GO list say \"Sc. 4\" and are thinner, in Cue Desk and the rehearsal file.\n- Audio Panel: drag the right edge of Loaded audio to widen it, so long file names fit (it remembers the width); hovering a name shows it in full.\n- Desktop app on Mac: if Cue Desk isn't in your Applications folder, it offers to move itself there, so macOS asks for folder access once instead of at every launch.\n\n### Fixed\n- Switching between light and dark now changes every part of the window at the same moment.\n- Settings: scrolling to the bottom marks About in the side column; the Done button no longer covers the settings.\n\n### Removed\n- The ring-out band and its drag handle are gone from the script: a cue that fades out now fades its colour at the Out GO, and the GO tag still shows the fade time.",
   "app": {
-    "file": "cue-desk-1.0.0-beta.6.html",
-    "size": 4768689,
-    "sha256": "55ce0d4fc2c0500d38fea34836d80ccc87d972203ed52b913574e557fff9a2d6",
-    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.6/cue-desk-1.0.0-beta.6.html"
+    "file": "cue-desk-1.0.0-beta.7.html",
+    "size": 6034447,
+    "sha256": "a857ec2197047250fdc246d1867eb0ca58a9c40cd31868f1a3604ceb6152d9a7",
+    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.7/cue-desk-1.0.0-beta.7.html"
   },
   "files": [
     {
-      "file": "Cue-Desk-1.0.0-beta.6-arm64.zip",
-      "size": 120484815,
-      "sha256": "1744ccacc0f94b93aff3a929d3d578c3f84839afab456e8188c1ffbfdab283b1",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.6/Cue-Desk-1.0.0-beta.6-arm64.zip"
+      "file": "cue-desk-1.0.0-beta.7.html",
+      "size": 6034447,
+      "sha256": "a857ec2197047250fdc246d1867eb0ca58a9c40cd31868f1a3604ceb6152d9a7",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.7/cue-desk-1.0.0-beta.7.html"
     },
     {
-      "file": "Cue-Desk-1.0.0-beta.6-x64.zip",
-      "size": 124633277,
-      "sha256": "238219a38344bcc15c7306d900559a22d25c10237f98e524571c1e857d58961a",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.6/Cue-Desk-1.0.0-beta.6-x64.zip"
-    },
-    {
-      "file": "Cue-Desk-1.0.0-beta.6-x86_64.AppImage",
-      "size": 128914981,
-      "sha256": "acad21ae779f08489818c0b03d60232f8b5286ac716a3d5448f12914eb65e56c",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.6/Cue-Desk-1.0.0-beta.6-x86_64.AppImage"
-    },
-    {
-      "file": "cue-desk-1.0.0-beta.6.html",
-      "size": 4768689,
-      "sha256": "55ce0d4fc2c0500d38fea34836d80ccc87d972203ed52b913574e557fff9a2d6",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.6/cue-desk-1.0.0-beta.6.html"
-    },
-    {
-      "file": "cue-desk-rehearsal-1.0.0-beta.6.html",
-      "size": 3731950,
-      "sha256": "421ed3b7f7790d29586290be381257904bcab796ea2a6f687e6e5ca3104c5a4d",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.6/cue-desk-rehearsal-1.0.0-beta.6.html"
+      "file": "cue-desk-rehearsal-1.0.0-beta.7.html",
+      "size": 3741280,
+      "sha256": "c69d365ca5b0a3e5635199f9b04d15f73edfd673758d1d38ba0339bcb08bcb57",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.7/cue-desk-rehearsal-1.0.0-beta.7.html"
     }
   ],
   "signature": {
     "keyId": "38852c864ac9223e",
-    "sig": "NwHXGeBOwcrOQWSeHn5AVRWe4FiHhuBoImx0pnHbpre+a/QFwqARlJO1w3f5FyPImdrAZYh9VgzxDBNO3l8MCA=="
+    "sig": "IPpUnC6dTCZjSwnzBTUSuuT9BlQkVVUDc689ObeISBXq5hWsPy7cieitFcp3gzX9VOQrMJ5g0zcyceRPEHGZDw=="
   }
 }
