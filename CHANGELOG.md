@@ -4,6 +4,24 @@ What changed in each version of Cue Desk, newest first. Format: [Keep a Changelo
 versions: [Semantic Versioning 2.0.0](https://semver.org/) (MAJOR.MINOR.PATCH: a new MAJOR changes something you
 rely on, a new MINOR adds features, a new PATCH fixes things).
 
+## [1.0.0-beta.10] - 2026-12-19
+
+### Added
+- Settings › Initials in margin pictures: each character's initials in their token instead of a plain dot (two letters when two characters would share them). The Stage panel uses the same initials. In the rehearsal file too.
+- Settings › Big zone abbreviations: the stage positions' short names drawn bigger and centred in their zones, in the Stage panel and the margin pictures. In the rehearsal file too.
+
+### Changed
+- Stage: clicking an italic direction printed in the script no longer opens the Stage panel; the move's square on the script does that.
+- Feedback: a sub-tab (Script, Audio, Stage) shows only while it has something to address, and the Feedback tab itself hides once everything is addressed.
+
+### Fixed
+- Stage: after clicking a stage direction (a move's square), the squares no longer grey out until the pointer moves.
+- Timeline: an SFX or stinger that shows only its pill now sits evenly in its ring on all four sides.
+- Stage: clicking a move's square (or its tag) on the script a second time now unselects it and closes the Stage panel; every further click toggles again. In the rehearsal file too.
+- Settings › Character names: names now take their staging colour even when the character was typed differently from the script (accents, lower case, a colon), and also when the name stands on its own line above the speech. In the rehearsal file, choosing from its drop-downs now works.
+- Hiding or showing the staging (zoom bar): the scene bands and audio marks now move together with the page as it slides, instead of lagging behind and catching up. In the rehearsal file too.
+- Stage: a move's start can be ⌘-dragged onto inserted lines (it lands on the line they belong to), and the pointer over inserted lines no longer changes to a menu cursor. In the rehearsal file too.
+
 ## [1.0.0-beta.9] - 2026-12-15
 
 ### Added

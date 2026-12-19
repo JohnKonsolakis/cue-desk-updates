@@ -1,33 +1,33 @@
 {
   "schema": 1,
   "product": "cue-desk",
-  "version": "1.0.0-beta.9",
+  "version": "1.0.0-beta.10",
   "channel": "beta",
-  "date": "2026-12-15",
+  "date": "2026-12-19",
   "minShell": "1.0.0-beta.3",
-  "notes": "### Added\n- Stage: clicking a stage direction in the script opens it in the Stage panel (its move, or the whole stage); clicking it again closes the panel. In the rehearsal file too.\n\n### Changed\n- Stage › Set up › Characters: a colour picker (eight colours or any other) and a drop-down of the script's speakers for each name, instead of the colour changing on every click.\n\n### Fixed\n- Stage panel: \"+ Character\" is now a menu of its own (✓ marks who is in the move; a second click closes it), so picking a character works in the rehearsal file too.\n- Rehearsal file: suggested moves work as moves do in Cue Desk: numbered in script order (not B0), characters start where they were and show their arrow, a suggested change can add a character (who now appears in the panel and on the margin picture), and the margin picture shows your suggested change.\n- Clicking a selected stage direction again closes the Stage panel and unselects it; a click while the panel is closing opens it again instead of being lost.\n- Stage: moving a character in an earlier move no longer moves the bend of their next arrow; the bend point stays where it was on the stage.\n- Hiding or showing the staging (zoom bar) no longer makes the script jump elsewhere and back: the line at the top stays put while the page slides.\n- Settings › Character names now works on PDF scripts: each speaker's printed name takes their staging colour.\n- Right-clicking inserted lines opens the line's menu (with Stage move here and Edit inserted lines…) instead of the edit window, like crossed-out and overwritten lines, in Cue Desk and the rehearsal file; the hover note is gone.\n- Rehearsal file: suggested stage moves show on the script with their margin pictures like moves, also in a show that has no moves yet.\n- Desktop app (with the new installer): a Complete licence (Audio + Stage) is recognised as Complete; the app now passes every module in a licence to the page, so modules added later work without a new installer.",
+  "notes": "### Added\n- Settings › Initials in margin pictures: each character's initials in their token instead of a plain dot (two letters when two characters would share them). The Stage panel uses the same initials. In the rehearsal file too.\n- Settings › Big zone abbreviations: the stage positions' short names drawn bigger and centred in their zones, in the Stage panel and the margin pictures. In the rehearsal file too.\n\n### Changed\n- Stage: clicking an italic direction printed in the script no longer opens the Stage panel; the move's square on the script does that.\n- Feedback: a sub-tab (Script, Audio, Stage) shows only while it has something to address, and the Feedback tab itself hides once everything is addressed.\n\n### Fixed\n- Stage: after clicking a stage direction (a move's square), the squares no longer grey out until the pointer moves.\n- Timeline: an SFX or stinger that shows only its pill now sits evenly in its ring on all four sides.\n- Stage: clicking a move's square (or its tag) on the script a second time now unselects it and closes the Stage panel; every further click toggles again. In the rehearsal file too.\n- Settings › Character names: names now take their staging colour even when the character was typed differently from the script (accents, lower case, a colon), and also when the name stands on its own line above the speech. In the rehearsal file, choosing from its drop-downs now works.\n- Hiding or showing the staging (zoom bar): the scene bands and audio marks now move together with the page as it slides, instead of lagging behind and catching up. In the rehearsal file too.\n- Stage: a move's start can be ⌘-dragged onto inserted lines (it lands on the line they belong to), and the pointer over inserted lines no longer changes to a menu cursor. In the rehearsal file too.",
   "app": {
-    "file": "cue-desk-1.0.0-beta.9.html",
-    "size": 6199434,
-    "sha256": "3632535e01286bf387f4404f04b9c61b6fd15cd707a45ae84bc0c3ea495dffde",
-    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.9/cue-desk-1.0.0-beta.9.html"
+    "file": "cue-desk-1.0.0-beta.10.html",
+    "size": 6205647,
+    "sha256": "f91096949398f9399ba6c5364e9ce1ab38af6c1a97bc730d42bdaf32eeda1b07",
+    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.10/cue-desk-1.0.0-beta.10.html"
   },
   "files": [
     {
-      "file": "cue-desk-1.0.0-beta.9.html",
-      "size": 6199434,
-      "sha256": "3632535e01286bf387f4404f04b9c61b6fd15cd707a45ae84bc0c3ea495dffde",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.9/cue-desk-1.0.0-beta.9.html"
+      "file": "cue-desk-1.0.0-beta.10.html",
+      "size": 6205647,
+      "sha256": "f91096949398f9399ba6c5364e9ce1ab38af6c1a97bc730d42bdaf32eeda1b07",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.10/cue-desk-1.0.0-beta.10.html"
     },
     {
-      "file": "cue-desk-rehearsal-1.0.0-beta.9.html",
-      "size": 3906267,
-      "sha256": "7d8d83319d2bdddea16f67ff4b8a1fd09a3d00e702cdee2b1519a4ab1ab66858",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.9/cue-desk-rehearsal-1.0.0-beta.9.html"
+      "file": "cue-desk-rehearsal-1.0.0-beta.10.html",
+      "size": 3912480,
+      "sha256": "4439ecf2be2a97427324b61d643904e0b5d21c4ed0a9a0e5cc00f42abdad4d0d",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.10/cue-desk-rehearsal-1.0.0-beta.10.html"
     }
   ],
   "signature": {
     "keyId": "38852c864ac9223e",
-    "sig": "HlYAWm4Oqn3ttFMXv94rQmanrq+gPizo+OOPfADo4OI8TgCm7fHc0p2NTnv99C/u05qsohrL4r7JaOmKbl6QDA=="
+    "sig": "A8o2bLJqxxacJ7bL1fEDXgKxPv26WeQljFTANfDaXMzpP50wrrI1NVFinZyixg1fpg9LerhrdYfBLb0oeNuYDg=="
   }
 }
