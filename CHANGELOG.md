@@ -4,6 +4,25 @@ What changed in each version of Cue Desk, newest first. Format: [Keep a Changelo
 versions: [Semantic Versioning 2.0.0](https://semver.org/) (MAJOR.MINOR.PATCH: a new MAJOR changes something you
 rely on, a new MINOR adds features, a new PATCH fixes things).
 
+## [1.0.0-beta.9] - 2026-12-15
+
+### Added
+- Stage: clicking a stage direction in the script opens it in the Stage panel (its move, or the whole stage); clicking it again closes the panel. In the rehearsal file too.
+
+### Changed
+- Stage › Set up › Characters: a colour picker (eight colours or any other) and a drop-down of the script's speakers for each name, instead of the colour changing on every click.
+
+### Fixed
+- Stage panel: "+ Character" is now a menu of its own (✓ marks who is in the move; a second click closes it), so picking a character works in the rehearsal file too.
+- Rehearsal file: suggested moves work as moves do in Cue Desk: numbered in script order (not B0), characters start where they were and show their arrow, a suggested change can add a character (who now appears in the panel and on the margin picture), and the margin picture shows your suggested change.
+- Clicking a selected stage direction again closes the Stage panel and unselects it; a click while the panel is closing opens it again instead of being lost.
+- Stage: moving a character in an earlier move no longer moves the bend of their next arrow; the bend point stays where it was on the stage.
+- Hiding or showing the staging (zoom bar) no longer makes the script jump elsewhere and back: the line at the top stays put while the page slides.
+- Settings › Character names now works on PDF scripts: each speaker's printed name takes their staging colour.
+- Right-clicking inserted lines opens the line's menu (with Stage move here and Edit inserted lines…) instead of the edit window, like crossed-out and overwritten lines, in Cue Desk and the rehearsal file; the hover note is gone.
+- Rehearsal file: suggested stage moves show on the script with their margin pictures like moves, also in a show that has no moves yet.
+- Desktop app (with the new installer): a Complete licence (Audio + Stage) is recognised as Complete; the app now passes every module in a licence to the page, so modules added later work without a new installer.
+
 ## [1.0.0-beta.8] - 2026-12-15
 
 ### Changed
