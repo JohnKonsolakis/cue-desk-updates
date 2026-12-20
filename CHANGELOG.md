@@ -4,6 +4,72 @@ What changed in each version of Cue Desk, newest first. Format: [Keep a Changelo
 versions: [Semantic Versioning 2.0.0](https://semver.org/) (MAJOR.MINOR.PATCH: a new MAJOR changes something you
 rely on, a new MINOR adds features, a new PATCH fixes things).
 
+## [1.0.0-beta.11] - 2026-12-20
+
+### Added
+- **Music folder** is watched while Cue Desk is open. A new mix is filed under its cue as the version in use, and a newer export of a loaded track replaces it (an export saved over the same file is read again). Each time, a window says what came in, and one Undo takes it back. Trims, level, fades and GO timings stay.
+- Audio panel: right-click a clip › Transition to a copy at the caret. A copy of its file goes on a new lane just below, starting on a new GO from the point the caret marks; on that GO the rest of the original goes silent.
+- Audio panel: ▶ Start here — an extra audio file in a cue can start on any GO whose line crosses it (right-click the joint); ✕ No longer start it here leaves it waiting, shown dashed with "no GO starts it". Rehearse, the rehearsal file and the QLab export follow it.
+- Audio panel: every audio file in a cue can have its own loops and its own fade down / fade back up, fade & pause / resume and leave-the-loop GOs, set the same way as on the cue's first file. They act on that file alone, in Rehearse, the rehearsal file and the QLab export.
+- Several audio files in one cue. ⌥-drag a clip in the Audio panel, or drag a file from Loaded audio onto a cue's clip or into the space beside the clips (hold ⌥ for a new version, or beside the clips a new cue, instead), and the cue plays another file: it looks like any other clip, on a lane of its own, with its own trims and fade-in. The cue's GOs act on every file: its GO starts them all, its Out GO fades them all, fade down/up and pause/resume take them all. Outside the Audio panel the cue looks as it always did (Rehearse shows it as one playing row); the QLab export gives each file its own Audio cue in the same GO group. Right-click a file › Remove this file takes it out again.
+- Several loops in one cue: draw a loop on the strip above a clip, then draw another after it. Right-click a later point › ⟲ Leave the loop (or use the pin or GO bar) to add a GO that leaves the loop that is playing; the music plays on into the next loop. Rehearse, the test GO and the QLab export follow it: the QLab Audio cue gets one vamp slice per loop and that GO a Devamp cue (a QLab licence is needed for Devamp). Several loops play without the loop cross-fade.
+- QLab export: when the clips on one GO have different fade shapes, each Fade cue is named with its own shape (curved or linear) instead of one cross-fade style for the GO.
+- Audio panel: synced switch on a GO. Click the playing clip's pin on a GO › ⇆ Synced switch to, and choose another music clip or one of the cue's versions; or pick both clips, select the GO and press ⇆ Synced switch in the GO bar. The other audio runs silently in step from the clip's start (dotted orange outline, "silent until GO n", ▷ where it starts) and cross-fades in on that GO (⇆ on both).
+- Audio panel: each clip has its own lane. Projects where several clips share a lane are converted when the panel shows them (one step you can undo; nothing about playback or GO numbers changes). A clip dragged or copied onto a lane that already has a clip goes onto a new lane just below it.
+- Audio panel: GO pins sit in the middle of each clip's waveform.
+- Audio panel: moving a GO in the panel only changes its timing; GOs never move on the script from the panel. Choosing Fade out on another GO moves the fade to that GO's moment and leaves the cue's own GO on its script word.
+- Audio panel: select GOs and clips together. ⇧-click adds or removes a clip or a GO (a selected GO's flag gets an orange ring); drag any selected item and the whole selection moves in time, so a GO and a clip keep their relation. A click on an empty part of the lanes clears the selection. The GO bar is now always one row above the lanes, so selecting a GO no longer moves the lanes. (A GO that starts a cue stays on its script word.)
+- Audio panel: while dragging a clip, hold ⌘ (Ctrl on Windows) to keep its time and only change its lane, or ⌥ (Alt) to drop a copy: another file of the same cue, playing from where you drop it. You can press or let go of either key in the middle of a drag. A "+ new lane" row appears under the last lane while you drag; drop a clip there to give it a lane of its own.
+- Audio panel: drag a lane by its ⠿ grip to move it up or down; its clips go with it. Unnamed lanes are numbered top to bottom, so they renumber when moved; a renamed lane keeps its name.
+- Audio panel: what each GO does to each clip. Wherever a GO line crosses a clip there is a small pin: a dashed + when the GO does nothing to it, or a sign for what it does (▶ start, ↘ fade out, ■ stop, ↓ fade down, ↑ fade back up, ‖ fade and pause, ⏵ resume, ⟲ leave the loop). Click a pin for that clip's choices on that GO. A GO bar above the lanes selects a GO, applies an action to the picked clips and lists what the GO does, each with ×; ⛓ Same fades keeps every fade on that GO one length and shape. Right-click anywhere on the lanes for a new GO at the caret (a short line that follows the mouse and snaps to GOs and clip edges) or at the playhead, or to move the playhead there.
+- Audio panel: each clip's fades are its own. A round handle at the top of the clip sets a fade's length, the fade is drawn in its shape across the waveform, and a small toggle inside it switches between equal power (curved) and equal gain (linear). Fading one clip in on a GO no longer changes the fade-out of the clip leaving on it.
+- Audio panel: a GO is a moment on the timeline. Drag a clip left or right and its GO stays put: dragged left, the GO starts the clip later in its file (the part before the GO line stays on the clip, silent); dragged right, it starts after its GO. Dragging a clip's left edge trims it while the waveform stays where it is.
+- Audio panel: lanes are always there (a new project starts with Lane 1); a clip shows a hand when you can move it; the volume line shows its level in dB when you point at it or drag it, and ⌘/Ctrl-double-click puts it back to 0 dB.
+- Inserted lines, part two: a new cue, SFX or visual made while an inserted line is selected starts on that line; Rehearse, the trigger sheet and QLab notes name its words; on PDF scripts inserted lines can be clicked, right-clicked and have GOs dragged onto them, in the rehearsal file too.
+- Inserted lines now behave like the script's own lines: the same pointer, a click selects them, and GO markers and stage moves can be dragged onto their words (they stay there after saving; if the inserted lines are removed, they go back to the line the insert belonged to).
+- Imported staging suggestions now show on the script, outlined in blue like other suggestions: a suggested new move appears as a move of its own, and a suggested change splits that move's picture and number into "now" and "new". Accept or drop them in the Stage panel; an accepted change becomes the move's newest entry, marked "imported" with the date it was suggested.
+
+### Changed
+- Loaded audio lists only the files in use: loading a newer file into a cue replaces its row instead of adding another. Older versions stay with the cue, so you can still switch back to them.
+- Audio panel: while a right-click menu is open, the caret stays where it was, also after a right-click on the ruler, and it now shows on the ruler too.
+- The rehearsal file's Settings is now the same page as Cue Desk's, with a side column and search: appearance, how the script looks, the stage pictures, your name, the thin timeline and the tour.
+- Audio panel: the Loop and Copy buttons are gone (draw loops on the loop strip; ⌥-drag copies). ⌘/Ctrl-C copies the picked clips and ⌘/Ctrl-V pastes them at the caret, each on a new lane so nothing overlaps.
+- Audio panel: a loop's cross-fade shows as a labelled button after the loop ("1.0 s cross-fade"): drag it sideways to change the length, with the fade-shape button beside it. Loop labels read in dark mode.
+- Audio panel: the New GO menu is smaller — New GO at the caret, New GO at the playhead (each showing the GO it would make) and Move the playhead here — and it also opens from a right-click on the time ruler.
+- Audio panel: much faster — drawing the lanes is about 20 times quicker, so hovering and dragging clips stay smooth.
+- Audio panel: scrolling through lanes is smooth again: the lane names and the lanes move together, and the time ruler with its GO markers stays fixed above them.
+- Audio panel: the GO bar at the top reads like the approved design: the selected GO and its time with its actions (Start here, Fade out here, Stop here, …), a line saying what that GO does for the picked clips (each with × to take it off), and a line saying what is selected. The GO button lists the GOs to pick from.
+- Audio panel: loops have a lighter look (a hatch on the clip, a slim bar with round handles above it); the empty loop strip says how to draw a loop.
+- Audio panel: picked clips get a soft glowing outline that changes slowly, and only clips you picked in the panel show it (the selected cue no longer looks picked on its own).
+- Audio panel: lanes and clips are thinner, and a clip's waveform grows or shrinks with its volume.
+- Audio panel: a clip can be dragged by its faint part (the part of the file that does not play) too.
+- Audio panel: when there are more lanes than fit, the lanes scroll under the time ruler, so the GO markers stay in view.
+- Audio panel: right-clicking a GO marker opens a small menu (move the playhead to it, or delete it) instead of deleting it straight away; the panel's menus are smaller, and a joint's menu names the clip, the GO and where in its file the GO crosses it.
+- Audio panel: the ↓ Fade… and ↘ Fade out buttons are gone: right-click a clip for a new GO at the playhead (or where you clicked) that fades it out, fades it down or pauses it; for GOs already there, use the pins or the GO bar. Right-click a clip with a loop to remove the loop.
+- Audio panel: a cross-fade is drawn as an orange link from one clip to the other at its GO, with a label showing the GO and the fade length, whether the clips are on the same lane or not.
+- Audio panel: a clip keeps its whole file. Where a GO or fade-out stops it early, the rest stays on the clip, faint (solid = heard, faint = silent). A cue that cross-fades in on the previous cue's GO now sits on the same line instead of dropping a row.
+- Audio panel: only a click on the time ruler at the top moves the playhead. Clicking a clip selects it (hold and drag to move it), and clicking empty lanes clears the selection, without moving the playhead. The rehearsal file works the same way.
+- Audio panel: clips have rounded ends with their name on a soft label, and GO flags are small rounded pills centred on their line, easier to read.
+- Deleting a cue or SFX that has audio no longer asks first: its files go to Loaded audio, so nothing is lost (Undo brings everything back).
+- Character colours are one brighter set: speakers' names on the script now match the vivid colours of the stage directions (new characters get them too).
+- Character names in their staging colour: speakers who are not set up as characters get an automatic colour; Stage › Set up starts with the script's speakers as characters in those colours, so they can be changed there; a character picked from a speaker keeps that speaker's lines after it is renamed.
+
+### Fixed
+- Export rehearsal file: the show includes only the audio its cues, stingers and SFX use, without older versions or Loaded audio. Mixes played from the music folder are now included too, so they play in the rehearsal file.
+- Escape with a menu open now only closes the menu; it no longer also deselects the cue and empties the Audio panel.
+- Audio panel: a GO you have just added (not applied yet) no longer merges with a later GO in the panel.
+- Audio panel: the caret and the line saying what is selected can be seen in dark mode.
+- Audio panel: a second loop drawn on a clip is added and shown straight away (a loop drawn before the first one used to replace it, and one the music did not reach yet was not shown).
+- Audio panel: dragging the copy row of a transition marker (from an older project) moves that copy, not the cue above it.
+- Rehearsal file: Settings opens again for a show whose stage is set up but has no moves yet.
+- Drop-down lists (in Settings and everywhere else) close again when you click them a second time, like the other menus.
+- QLab export: a fade down or fade & pause on music that loops with a cross-fade now fades (and pauses) the loop too, not only the part before it; resume brings back what was paused.
+- Audio panel: the ▶ pin at a clip's start no longer blocks its trim edge: drag there to trim, click without moving to open the pin's menu.
+- Audio panel undo: ↶ and ⌘Z undo whatever you did last in the panel, whether a change not applied yet or a saved one (moving a clip to another lane, a copy, a synced switch, Apply). They stay available after Apply, and undoing Apply brings its changes back so you can adjust and apply them again. A cue that an undo brings back shows in the panel again.
+
+### Removed
+- Audio panel: the ⤳ Marker and ⤳ Plain copy buttons are gone; ⌘/Ctrl-C and ⌘/Ctrl-V copy clips, and Transition to a copy at the caret does the rest. Markers in shows saved before still play in Rehearse and the rehearsal file and still export to QLab, and you can still set or remove them.
+
 ## [1.0.0-beta.10] - 2026-12-19
 
 ### Added
