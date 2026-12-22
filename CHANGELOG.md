@@ -4,6 +4,28 @@ What changed in each version of Cue Desk, newest first. Format: [Keep a Changelo
 versions: [Semantic Versioning 2.0.0](https://semver.org/) (MAJOR.MINOR.PATCH: a new MAJOR changes something you
 rely on, a new MINOR adds features, a new PATCH fixes things).
 
+## [1.0.0-beta.12] - 2026-12-22
+
+### Added
+- Cue Sheets: an import that matches cues already on the sheet is reviewed first, in an **Incoming** list beside the cues, like rehearsal feedback. A row finds its cue by its name (or part of it), by the cue number, or by its times when the name is another one. For each: Update (with a tick per value), Add as new, or leave out; accept all the clear ones at once, and put any of them back. New values show in blue until you accept them, and an export tells you when some still wait. It works for B-WAV files, pasted lists, Nuendo markers and MIDI.
+- Cue Sheets: Import list… reads broadcast WAV files. Pick one or many: each becomes a cue, from the timecode in the file to its end, named after the file. It tells you which files have no timecode, or were made at another frame rate.
+- Project tabs show an icon for what each one is: a script, a picture project or a cue sheet.
+
+### Changed
+- Audio panel: Delete (or Backspace) removes the files picked in the panel and leaves the cue alone; the files go to Loaded audio. Click the cue on the timeline or the script first to delete the cue itself.
+- Deleting a cue or SFX that has audio asks first. Its files stay in Loaded audio, also when several cues are deleted together (those files used to disappear from the list).
+- Audio panel: **Move to (copy)** (was "Transition to a copy at the caret") is in a clip's right-click menu, in a GO's menu on a clip and in the GO bar. From that point a copy of the file on a new lane below takes over with a 2 s cross-fade; the two clips then drag separately. It also works while the panel has changes not applied yet (they are applied first), and the clip's later GOs go to the copy.
+- Audio panel: Fade down and Fade & pause happen on the clip itself. The rest of the clip goes silent (faint) instead of showing a second copy of the file below it, and no extra GO is added: to bring the music back, right-click the silent part › Fade back up (or Resume after a pause).
+
+### Fixed
+- Cue Sheets: “Replace the cues on this sheet” keeps the credits and use of cues that have the same title.
+- Audio panel: a clip's fade, stop or pause icon is no longer hidden under the empty + of a GO next to it, so it can always be right-clicked and removed (for example the fade that stays after you delete a copy). The zoom also stays where it was when a file is added or deleted.
+- Audio panel: a GO that does something to two clips is drawn once, not as two flags on top of each other; and right-clicking a clip right on a GO's line uses that GO instead of adding another one at the same place.
+- Audio panel: clips below one with several loops no longer disappear from the picture.
+- Audio panel: dragging the length of a fade down no longer changes the fade that brings the music back.
+- Audio panel: after an undo or redo, a clip's right-click menu offers what fits the clip as it is now (it went by the clip as it was before the undo).
+- Cue Sheets: a sheet opened right after cues were sent to it always has the send in its undo history (it could be missing).
+
 ## [1.0.0-beta.11] - 2026-12-20
 
 ### Added
