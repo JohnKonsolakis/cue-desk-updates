@@ -4,6 +4,28 @@ What changed in each version of Cue Desk, newest first. Format: [Keep a Changelo
 versions: [Semantic Versioning 2.0.0](https://semver.org/) (MAJOR.MINOR.PATCH: a new MAJOR changes something you
 rely on, a new MINOR adds features, a new PATCH fixes things).
 
+## [1.0.0-beta.14] - 2026-12-22
+
+### Added
+- Rehearsal file: it keeps a short record of freezes and errors on that computer: when, how long, what was pressed and how much memory was in use, nothing anyone wrote. It goes along in the notes file, and **Something froze?** in the notes window saves it on its own. Nothing is sent by itself.
+
+### Changed
+- Desktop app (needs the next installer): autosaves of cue sheets go to a folder of their own, **Cue Sheets**, inside the autosave folder, as .cuesheet files. Sheets autosaved before move there by themselves. Script and picture projects stay where they are.
+- Autosaves and saved versions of a cue sheet say how many cues it has, and the Autosaves window marks which projects are cue sheets.
+- Audio panel: empty lanes go away and the lanes below move up. The panel shows only the lanes that the cues you are looking at use, plus lanes with a name and a lane you just added with + Lane.
+
+### Fixed
+- Rehearsal file freezing until it was reloaded, three causes: in a short window with the Audio panel open, the GO button could slide out of view with no way back; after the computer slept or its sound output changed, GOs were silent and the times stood still; and all of a show's audio was held in memory at once, gigabytes for a big show. GO now stays in view, the sound comes back by itself and goes on from where it was, and only the audio needed next is kept ready. The last two also apply to Rehearse in Cue Desk.
+- Rehearsal file: a GO with the Audio panel open takes less work again (it held everything up for 2–3 seconds in big shows until 1.0.0-beta.12).
+- Back up all projects now includes cue sheets. They were left out without a word: if you rely on such a backup, make a new one.
+- A closed cue sheet or picture project opens again from Recent and with Reopen closed project. It said its script was no longer stored.
+- Opening the file of a cue sheet or picture project that has newer work on this computer asks which one to open, as for script projects, instead of putting the older file over it.
+- Autosaves, saved versions and backups of a cue sheet open as separate copies, and its versions download as .cuesheet files.
+- Desktop app: cues sent to a cue sheet that isn't open are written into its file and its autosaves at once. A picture project's file, once opened, is kept up to date like a script project's.
+- Audio panel: dragging the copy made by Move to (copy) to the right keeps its start and its fade-in on its GO and plays from earlier in the file, instead of leaving a gap after the GO. Only past the beginning of the file does it start late. The same goes for a file with its own GO from ▶ Start here.
+- Audio panel: the GO made by Move to (copy) works on its own. In the panel's GO test the copy started together with the cue's first GO; it now waits for its GO, as it already did in Rehearse. The same goes for a file given its own GO with ▶ Start here. A cue's second file is also no longer started twice there.
+- Audio panel: that GO looks like any other GO. The bold coloured line is only for a GO that starts another cue over one that is still playing.
+
 ## [1.0.0-beta.13] - 2026-12-22
 
 ### Added

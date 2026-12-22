@@ -1,33 +1,33 @@
 {
   "schema": 1,
   "product": "cue-desk",
-  "version": "1.0.0-beta.13",
+  "version": "1.0.0-beta.14",
   "channel": "beta",
   "date": "2026-12-22",
   "minShell": "1.0.0-beta.3",
-  "notes": "### Added\n- Audio panel: each cue shown has its own **region**, a border in its colour that starts at its first GO and reaches as far right and down as its audio files. It follows while you drag, add or delete files. With several cues shown, each keeps its own region, also when their lanes are mixed; a cue's extra files now have the cue's colour.\n- Audio panel: a region's **name**, at its top left, is a handle. Drag it up or down to move all of the cue's lanes together; click it to pick all of its files.\n\n### Changed\n- Audio panel: no file of a cue is special any more. When a cue's first file is deleted, its next one moves up and takes its place, with its own trims, fades, loops and GOs. Projects where a cue showed “no audio yet” although another file in it plays are put right when they open.\n- Audio panel: a file dragged from Loaded audio onto a cue's clip now replaces that clip's audio (the cue keeps its place, its GOs and its settings; the old file stays in the cue's versions). Onto a cue with no audio yet, it becomes its audio. Hold ⌥ (Alt) to add it as another file instead; dropped beside the clips it is another file too, as before.\n\n### Fixed\n- Audio panel: a file just dropped is picked, so Delete takes it off again right away; and Delete on a cue's empty clip says where its audio is instead of doing nothing useful.\n- Audio panel: dragging a file from Loaded audio, and dropping it, no longer lags in projects with many cues; picking another cue is quicker too.",
+  "notes": "### Added\n- Rehearsal file: it keeps a short record of freezes and errors on that computer: when, how long, what was pressed and how much memory was in use, nothing anyone wrote. It goes along in the notes file, and **Something froze?** in the notes window saves it on its own. Nothing is sent by itself.\n\n### Changed\n- Desktop app (needs the next installer): autosaves of cue sheets go to a folder of their own, **Cue Sheets**, inside the autosave folder, as .cuesheet files. Sheets autosaved before move there by themselves. Script and picture projects stay where they are.\n- Autosaves and saved versions of a cue sheet say how many cues it has, and the Autosaves window marks which projects are cue sheets.\n- Audio panel: empty lanes go away and the lanes below move up. The panel shows only the lanes that the cues you are looking at use, plus lanes with a name and a lane you just added with + Lane.\n\n### Fixed\n- Rehearsal file freezing until it was reloaded, three causes: in a short window with the Audio panel open, the GO button could slide out of view with no way back; after the computer slept or its sound output changed, GOs were silent and the times stood still; and all of a show's audio was held in memory at once, gigabytes for a big show. GO now stays in view, the sound comes back by itself and goes on from where it was, and only the audio needed next is kept ready. The last two also apply to Rehearse in Cue Desk.\n- Rehearsal file: a GO with the Audio panel open takes less work again (it held everything up for 2–3 seconds in big shows until 1.0.0-beta.12).\n- Back up all projects now includes cue sheets. They were left out without a word: if you rely on such a backup, make a new one.\n- A closed cue sheet or picture project opens again from Recent and with Reopen closed project. It said its script was no longer stored.\n- Opening the file of a cue sheet or picture project that has newer work on this computer asks which one to open, as for script projects, instead of putting the older file over it.\n- Autosaves, saved versions and backups of a cue sheet open as separate copies, and its versions download as .cuesheet files.\n- Desktop app: cues sent to a cue sheet that isn't open are written into its file and its autosaves at once. A picture project's file, once opened, is kept up to date like a script project's.\n- Audio panel: dragging the copy made by Move to (copy) to the right keeps its start and its fade-in on its GO and plays from earlier in the file, instead of leaving a gap after the GO. Only past the beginning of the file does it start late. The same goes for a file with its own GO from ▶ Start here.\n- Audio panel: the GO made by Move to (copy) works on its own. In the panel's GO test the copy started together with the cue's first GO; it now waits for its GO, as it already did in Rehearse. The same goes for a file given its own GO with ▶ Start here. A cue's second file is also no longer started twice there.\n- Audio panel: that GO looks like any other GO. The bold coloured line is only for a GO that starts another cue over one that is still playing.",
   "app": {
-    "file": "cue-desk-1.0.0-beta.13.html",
-    "size": 6414047,
-    "sha256": "69110830fdab29ba67e6d4e00801bcd207b49cb9751948a2a7e3abfdfbd5fb0e",
-    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.13/cue-desk-1.0.0-beta.13.html"
+    "file": "cue-desk-1.0.0-beta.14.html",
+    "size": 6432291,
+    "sha256": "bc8395077235af53e77916342d1ca216ec4e8e3529ffdd12e8a1d42ef21df93c",
+    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.14/cue-desk-1.0.0-beta.14.html"
   },
   "files": [
     {
-      "file": "cue-desk-1.0.0-beta.13.html",
-      "size": 6414047,
-      "sha256": "69110830fdab29ba67e6d4e00801bcd207b49cb9751948a2a7e3abfdfbd5fb0e",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.13/cue-desk-1.0.0-beta.13.html"
+      "file": "cue-desk-1.0.0-beta.14.html",
+      "size": 6432291,
+      "sha256": "bc8395077235af53e77916342d1ca216ec4e8e3529ffdd12e8a1d42ef21df93c",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.14/cue-desk-1.0.0-beta.14.html"
     },
     {
-      "file": "cue-desk-rehearsal-1.0.0-beta.13.html",
-      "size": 4092789,
-      "sha256": "b0b42dd655c4210ddaff7e9042f1d041376f379f2d0cbc8a40039db2f39ef2c5",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.13/cue-desk-rehearsal-1.0.0-beta.13.html"
+      "file": "cue-desk-rehearsal-1.0.0-beta.14.html",
+      "size": 4109833,
+      "sha256": "ac01df0827c60710361645427c35ab403ea71913258bf5197f50bb22c3c788cf",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.14/cue-desk-rehearsal-1.0.0-beta.14.html"
     }
   ],
   "signature": {
     "keyId": "38852c864ac9223e",
-    "sig": "f1MjAfX75wN14M+cZrK+wqYshaxgZ0w6hBe30z+7OYffrTGizIgC3RkHnfqDNqAHu71iXAmRCFCz9ONdllwiBQ=="
+    "sig": "H3KUwmHpwNZSrbqu3k/brfbhp73NZ1BL9KGxpnGSD7FxrRX2dHIJewARHySb3XlGYVqGavD4z/HhL9TmMwE/Ag=="
   }
 }
