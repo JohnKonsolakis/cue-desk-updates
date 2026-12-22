@@ -4,6 +4,20 @@ What changed in each version of Cue Desk, newest first. Format: [Keep a Changelo
 versions: [Semantic Versioning 2.0.0](https://semver.org/) (MAJOR.MINOR.PATCH: a new MAJOR changes something you
 rely on, a new MINOR adds features, a new PATCH fixes things).
 
+## [1.0.0-beta.13] - 2026-12-22
+
+### Added
+- Audio panel: each cue shown has its own **region**, a border in its colour that starts at its first GO and reaches as far right and down as its audio files. It follows while you drag, add or delete files. With several cues shown, each keeps its own region, also when their lanes are mixed; a cue's extra files now have the cue's colour.
+- Audio panel: a region's **name**, at its top left, is a handle. Drag it up or down to move all of the cue's lanes together; click it to pick all of its files.
+
+### Changed
+- Audio panel: no file of a cue is special any more. When a cue's first file is deleted, its next one moves up and takes its place, with its own trims, fades, loops and GOs. Projects where a cue showed “no audio yet” although another file in it plays are put right when they open.
+- Audio panel: a file dragged from Loaded audio onto a cue's clip now replaces that clip's audio (the cue keeps its place, its GOs and its settings; the old file stays in the cue's versions). Onto a cue with no audio yet, it becomes its audio. Hold ⌥ (Alt) to add it as another file instead; dropped beside the clips it is another file too, as before.
+
+### Fixed
+- Audio panel: a file just dropped is picked, so Delete takes it off again right away; and Delete on a cue's empty clip says where its audio is instead of doing nothing useful.
+- Audio panel: dragging a file from Loaded audio, and dropping it, no longer lags in projects with many cues; picking another cue is quicker too.
+
 ## [1.0.0-beta.12] - 2026-12-22
 
 ### Added

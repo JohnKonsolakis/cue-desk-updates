@@ -1,33 +1,33 @@
 {
   "schema": 1,
   "product": "cue-desk",
-  "version": "1.0.0-beta.12",
+  "version": "1.0.0-beta.13",
   "channel": "beta",
   "date": "2026-12-22",
   "minShell": "1.0.0-beta.3",
-  "notes": "### Added\n- Cue Sheets: an import that matches cues already on the sheet is reviewed first, in an **Incoming** list beside the cues, like rehearsal feedback. A row finds its cue by its name (or part of it), by the cue number, or by its times when the name is another one. For each: Update (with a tick per value), Add as new, or leave out; accept all the clear ones at once, and put any of them back. New values show in blue until you accept them, and an export tells you when some still wait. It works for B-WAV files, pasted lists, Nuendo markers and MIDI.\n- Cue Sheets: Import list… reads broadcast WAV files. Pick one or many: each becomes a cue, from the timecode in the file to its end, named after the file. It tells you which files have no timecode, or were made at another frame rate.\n- Project tabs show an icon for what each one is: a script, a picture project or a cue sheet.\n\n### Changed\n- Audio panel: Delete (or Backspace) removes the files picked in the panel and leaves the cue alone; the files go to Loaded audio. Click the cue on the timeline or the script first to delete the cue itself.\n- Deleting a cue or SFX that has audio asks first. Its files stay in Loaded audio, also when several cues are deleted together (those files used to disappear from the list).\n- Audio panel: **Move to (copy)** (was \"Transition to a copy at the caret\") is in a clip's right-click menu, in a GO's menu on a clip and in the GO bar. From that point a copy of the file on a new lane below takes over with a 2 s cross-fade; the two clips then drag separately. It also works while the panel has changes not applied yet (they are applied first), and the clip's later GOs go to the copy.\n- Audio panel: Fade down and Fade & pause happen on the clip itself. The rest of the clip goes silent (faint) instead of showing a second copy of the file below it, and no extra GO is added: to bring the music back, right-click the silent part › Fade back up (or Resume after a pause).\n\n### Fixed\n- Cue Sheets: “Replace the cues on this sheet” keeps the credits and use of cues that have the same title.\n- Audio panel: a clip's fade, stop or pause icon is no longer hidden under the empty + of a GO next to it, so it can always be right-clicked and removed (for example the fade that stays after you delete a copy). The zoom also stays where it was when a file is added or deleted.\n- Audio panel: a GO that does something to two clips is drawn once, not as two flags on top of each other; and right-clicking a clip right on a GO's line uses that GO instead of adding another one at the same place.\n- Audio panel: clips below one with several loops no longer disappear from the picture.\n- Audio panel: dragging the length of a fade down no longer changes the fade that brings the music back.\n- Audio panel: after an undo or redo, a clip's right-click menu offers what fits the clip as it is now (it went by the clip as it was before the undo).\n- Cue Sheets: a sheet opened right after cues were sent to it always has the send in its undo history (it could be missing).",
+  "notes": "### Added\n- Audio panel: each cue shown has its own **region**, a border in its colour that starts at its first GO and reaches as far right and down as its audio files. It follows while you drag, add or delete files. With several cues shown, each keeps its own region, also when their lanes are mixed; a cue's extra files now have the cue's colour.\n- Audio panel: a region's **name**, at its top left, is a handle. Drag it up or down to move all of the cue's lanes together; click it to pick all of its files.\n\n### Changed\n- Audio panel: no file of a cue is special any more. When a cue's first file is deleted, its next one moves up and takes its place, with its own trims, fades, loops and GOs. Projects where a cue showed “no audio yet” although another file in it plays are put right when they open.\n- Audio panel: a file dragged from Loaded audio onto a cue's clip now replaces that clip's audio (the cue keeps its place, its GOs and its settings; the old file stays in the cue's versions). Onto a cue with no audio yet, it becomes its audio. Hold ⌥ (Alt) to add it as another file instead; dropped beside the clips it is another file too, as before.\n\n### Fixed\n- Audio panel: a file just dropped is picked, so Delete takes it off again right away; and Delete on a cue's empty clip says where its audio is instead of doing nothing useful.\n- Audio panel: dragging a file from Loaded audio, and dropping it, no longer lags in projects with many cues; picking another cue is quicker too.",
   "app": {
-    "file": "cue-desk-1.0.0-beta.12.html",
-    "size": 6400441,
-    "sha256": "2962f23b4bfb4771dca9a567be852f31d55a59c42305ec85a041e065d1a5c47f",
-    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.12/cue-desk-1.0.0-beta.12.html"
+    "file": "cue-desk-1.0.0-beta.13.html",
+    "size": 6414047,
+    "sha256": "69110830fdab29ba67e6d4e00801bcd207b49cb9751948a2a7e3abfdfbd5fb0e",
+    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.13/cue-desk-1.0.0-beta.13.html"
   },
   "files": [
     {
-      "file": "cue-desk-1.0.0-beta.12.html",
-      "size": 6400441,
-      "sha256": "2962f23b4bfb4771dca9a567be852f31d55a59c42305ec85a041e065d1a5c47f",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.12/cue-desk-1.0.0-beta.12.html"
+      "file": "cue-desk-1.0.0-beta.13.html",
+      "size": 6414047,
+      "sha256": "69110830fdab29ba67e6d4e00801bcd207b49cb9751948a2a7e3abfdfbd5fb0e",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.13/cue-desk-1.0.0-beta.13.html"
     },
     {
-      "file": "cue-desk-rehearsal-1.0.0-beta.12.html",
-      "size": 4079183,
-      "sha256": "37f066fd3dd32b8b7ba856907f143eba28556c04a49ed3bef8507042512b45db",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.12/cue-desk-rehearsal-1.0.0-beta.12.html"
+      "file": "cue-desk-rehearsal-1.0.0-beta.13.html",
+      "size": 4092789,
+      "sha256": "b0b42dd655c4210ddaff7e9042f1d041376f379f2d0cbc8a40039db2f39ef2c5",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.13/cue-desk-rehearsal-1.0.0-beta.13.html"
     }
   ],
   "signature": {
     "keyId": "38852c864ac9223e",
-    "sig": "f2K6xEebN8PfXRq+TFwwJUhd72Mp8thls220idIAVMZmG7/hvLfBu7S5dh1gy6H/uy0jSbddl95fSR8VXnuHBg=="
+    "sig": "f1MjAfX75wN14M+cZrK+wqYshaxgZ0w6hBe30z+7OYffrTGizIgC3RkHnfqDNqAHu71iXAmRCFCz9ONdllwiBQ=="
   }
 }
