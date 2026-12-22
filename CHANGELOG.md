@@ -4,6 +4,18 @@ What changed in each version of Cue Desk, newest first. Format: [Keep a Changelo
 versions: [Semantic Versioning 2.0.0](https://semver.org/) (MAJOR.MINOR.PATCH: a new MAJOR changes something you
 rely on, a new MINOR adds features, a new PATCH fixes things).
 
+## [1.0.0-beta.15] - 2026-12-22
+
+### Changed
+- Audio panel: Fade out, Stop and Leave the loop chosen on a GO that is already there now join that GO: one press does both. Until now the cue kept its own Out GO on its script word, which made two GOs at the same moment. At a free moment nothing changes: the cue's own Out GO keeps its word and only its timing moves. If it shares its Out GO with another cue, it gets a new one.
+
+### Fixed
+- Audio panel: one GO stays one GO, whatever it does. After Move to (copy), adding another GO and pressing Apply could leave two GOs at the same moment, one starting the copy and one fading the original. A project where this happened is put right when you open it.
+- Scrolling the script right after opening or closing the Audio panel no longer jumps the page back to where it was.
+- Audio panel: removing a copy while other changes wait for Apply no longer leaves its GOs behind. Such a GO did nothing when pressed but still counted in the show; projects that have one lose it when you open them, so later GO numbers can go down.
+- Audio panel: dragging a GO's flag, deleting the GO from its menu, or moving it on the script now takes everything the cue does on it along. Deleting the GO that starts a copy no longer makes the copy start with the cue.
+- Audio panel: a new GO never lands on another GO's word by accident; it joins one only when you choose that GO. It also shows its number and its place at once, not only after Apply.
+
 ## [1.0.0-beta.14] - 2026-12-22
 
 ### Added
