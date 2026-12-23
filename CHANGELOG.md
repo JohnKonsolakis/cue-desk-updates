@@ -4,6 +4,31 @@ What changed in each version of Cue Desk, newest first. Format: [Keep a Changelo
 versions: [Semantic Versioning 2.0.0](https://semver.org/) (MAJOR.MINOR.PATCH: a new MAJOR changes something you
 rely on, a new MINOR adds features, a new PATCH fixes things).
 
+## [1.0.0-beta.16] - 2026-12-23
+
+### Added
+- Synced switch works on looping cues: every version plays the cue's own loop, in step, and the switch lands at the same point of the loop. The clip's right-click menu offers it at any moment, not only on a GO that is already there. In QLab the loop of such a cue joins with a cut instead of a cross-fade, so that the versions stay in step; the export says so.
+- Audio panel: Fade out and Stop work on one file of a cue while its other files play on. Only that file goes silent; until now it was refused, because the cue had other GOs after it.
+- Audio panel: a looping clip can move on to a copy. Right-click it, or pick a GO, and choose **Move to (copy)**: the copy starts where the GO crosses the waveform, so a GO past the loop goes on from that later part, and the copy doesn't loop.
+- Audio panel: **Leave the loop** works on any GO while the clip loops, also when the cue has more GOs after it.
+
+### Fixed
+- After a synced switch, the menu offers the way back to the version before it.
+- Rehearse: after a pause in a loop with a cross-fade, the music resumes where it paused.
+- QLab export: a loop with a cross-fade that fades down (Fade down, or Move to (copy)) stays silent. QLab puts the levels back each time such a loop repeats, so it was heard again on the next pass. If a later GO fades it back up, its loop joins with a cut instead of the cross-fade, and the export says so.
+- QLab export: a pause on a cue with synced switches pauses all its versions, so they stay in step.
+- Audio panel: with two cues shown, a cue that starts on another cue's transition is drawn at that GO, not after the whole of the other cue, and a cue that follows one with several files comes after its last file.
+- Audio panel: a new GO at the end of a cue no longer takes over the script word of the GO that also starts the next cue. The next cue then started on the wrong GO.
+- Audio panel: fades, pauses and stops are no longer offered on a stinger, or on an SFX that can't take them. They looked applied but never happened in the show.
+- Audio panel: when one GO ends a cue and starts the next, fading the first cue out earlier puts the new GO before the old one on the script, and the next cue keeps its own GO. The new GO could land after it, and the next cue then jumped to the wrong place in the panel.
+- Audio panel: right-clicking the part of a clip after a jump or a synced switch offers the GOs again.
+- Audio panel: Move to (copy) works after a pause or a synced switch, and copies the version playing at that point. After a jump the copy goes on from where the music has got to; it started from the wrong place.
+- Audio panel: with two or more cues selected, the GO tools work on every one of them, not only the first. Pick a GO and they act on the clip it belongs to; with several clips picked, on each one that can take it.
+- Audio panel: Fade out and Stop are no longer offered on a GO after a clip's music has ended.
+- Timeline and script: when a cue with no Out GO starts another cue on its last GO, the two now show as a hand-off, like any other: the next cue sits right under it, with the arrow between them.
+- Script: a cue that starts on the line after another one plays out sits right under it beside the page again, not one lane further out.
+- Audio panel: a loop drawn in any lane below a cue's first one no longer fades out the whole cue. It only loops, until a GO you add ends it, and the clip says so while there is none. Removing a loop also takes away the fade-out that a loop on the first lane brings, unless you changed that fade.
+
 ## [1.0.0-beta.15] - 2026-12-22
 
 ### Changed
