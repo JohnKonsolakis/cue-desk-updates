@@ -1,33 +1,33 @@
 {
   "schema": 1,
   "product": "cue-desk",
-  "version": "1.0.0-beta.16",
+  "version": "1.0.0-beta.17",
   "channel": "beta",
   "date": "2026-12-23",
   "minShell": "1.0.0-beta.3",
-  "notes": "### Added\n- Synced switch works on looping cues: every version plays the cue's own loop, in step, and the switch lands at the same point of the loop. The clip's right-click menu offers it at any moment, not only on a GO that is already there. In QLab the loop of such a cue joins with a cut instead of a cross-fade, so that the versions stay in step; the export says so.\n- Audio panel: Fade out and Stop work on one file of a cue while its other files play on. Only that file goes silent; until now it was refused, because the cue had other GOs after it.\n- Audio panel: a looping clip can move on to a copy. Right-click it, or pick a GO, and choose **Move to (copy)**: the copy starts where the GO crosses the waveform, so a GO past the loop goes on from that later part, and the copy doesn't loop.\n- Audio panel: **Leave the loop** works on any GO while the clip loops, also when the cue has more GOs after it.\n\n### Fixed\n- After a synced switch, the menu offers the way back to the version before it.\n- Rehearse: after a pause in a loop with a cross-fade, the music resumes where it paused.\n- QLab export: a loop with a cross-fade that fades down (Fade down, or Move to (copy)) stays silent. QLab puts the levels back each time such a loop repeats, so it was heard again on the next pass. If a later GO fades it back up, its loop joins with a cut instead of the cross-fade, and the export says so.\n- QLab export: a pause on a cue with synced switches pauses all its versions, so they stay in step.\n- Audio panel: with two cues shown, a cue that starts on another cue's transition is drawn at that GO, not after the whole of the other cue, and a cue that follows one with several files comes after its last file.\n- Audio panel: a new GO at the end of a cue no longer takes over the script word of the GO that also starts the next cue. The next cue then started on the wrong GO.\n- Audio panel: fades, pauses and stops are no longer offered on a stinger, or on an SFX that can't take them. They looked applied but never happened in the show.\n- Audio panel: when one GO ends a cue and starts the next, fading the first cue out earlier puts the new GO before the old one on the script, and the next cue keeps its own GO. The new GO could land after it, and the next cue then jumped to the wrong place in the panel.\n- Audio panel: right-clicking the part of a clip after a jump or a synced switch offers the GOs again.\n- Audio panel: Move to (copy) works after a pause or a synced switch, and copies the version playing at that point. After a jump the copy goes on from where the music has got to; it started from the wrong place.\n- Audio panel: with two or more cues selected, the GO tools work on every one of them, not only the first. Pick a GO and they act on the clip it belongs to; with several clips picked, on each one that can take it.\n- Audio panel: Fade out and Stop are no longer offered on a GO after a clip's music has ended.\n- Timeline and script: when a cue with no Out GO starts another cue on its last GO, the two now show as a hand-off, like any other: the next cue sits right under it, with the arrow between them.\n- Script: a cue that starts on the line after another one plays out sits right under it beside the page again, not one lane further out.\n- Audio panel: a loop drawn in any lane below a cue's first one no longer fades out the whole cue. It only loops, until a GO you add ends it, and the clip says so while there is none. Removing a loop also takes away the fade-out that a loop on the first lane brings, unless you changed that fade.",
+  "notes": "### Changed\n- Audio panel: New GO at the caret and New GO at the playhead (right-click a clip, an empty lane or the ruler) now place a GO, with a dashed flag and a + on every clip it crosses. Click each + to say what that clip does; all of them are on the one GO. Drag the flag to move it, right-click it or press Delete to remove it. Undo covers it.\n- The music folder is linked per project: another show no longer gets this show's files filed under its cue numbers. A project that already plays files from a folder keeps its link.\n\n### Fixed\n- Jumping to a line right after the window opened or changed size no longer throws the script back to where it was.\n- Audio panel: the right-click menu opens at once. In a show with many cues it took from one to six seconds.\n- Audio panel: Loaded audio has one row per track, its newest export. Not filed lists the tracks no cue plays that are in the music folder now, or that you loaded. Old exports, second formats and files deleted from the folder no longer pile up there. Files waiting in the folder can be dragged from the list to a clip.\n- Load audio and the music folder file a track with the cue that plays it, by its name, before they look at the number. With two cues playing \"M21 - Opening Theme\" and \"M21 - Opening Theme (PIANO)\", newer exports of both went to the cue numbered M21, and only the last one was used.\n- Another piece with the same number no longer takes a cue's place by itself. Load audio asks; the music folder leaves it in Loaded audio and says so.\n- A file replaced by a newer export is replaced wherever it plays, also on a cue's second clip or after a synced switch. The new file used to take over the cue's first clip.\n- A file called M14.1 or M14a is no longer filed under M14, and a number typed with a Greek letter that looks like a Latin one (Μ15) is recognised.\n- When a WAV and an MP3 of the same mix are there, only the newest is loaded.\n- The music folder waits until an export is finished before it loads it, and a load you undo stays undone after a restart.\n- Putting missing audio back no longer changes which version a cue plays.",
   "app": {
-    "file": "cue-desk-1.0.0-beta.16.html",
-    "size": 6459225,
-    "sha256": "faa5bb196abf0cf33453e6cbc91eed1bfe36f5cd5043e85f55b922c5cea0ff1d",
-    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.16/cue-desk-1.0.0-beta.16.html"
+    "file": "cue-desk-1.0.0-beta.17.html",
+    "size": 6478929,
+    "sha256": "14834df6397546d105e33d3aae6c83322706f7b42d4fa829a20b736c7b58da31",
+    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.17/cue-desk-1.0.0-beta.17.html"
   },
   "files": [
     {
-      "file": "cue-desk-1.0.0-beta.16.html",
-      "size": 6459225,
-      "sha256": "faa5bb196abf0cf33453e6cbc91eed1bfe36f5cd5043e85f55b922c5cea0ff1d",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.16/cue-desk-1.0.0-beta.16.html"
+      "file": "cue-desk-1.0.0-beta.17.html",
+      "size": 6478929,
+      "sha256": "14834df6397546d105e33d3aae6c83322706f7b42d4fa829a20b736c7b58da31",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.17/cue-desk-1.0.0-beta.17.html"
     },
     {
-      "file": "cue-desk-rehearsal-1.0.0-beta.16.html",
-      "size": 4136767,
-      "sha256": "f07177eb0da8caf54d15ac5a47bd9e85164330daa9e6e7e1bd37c6a3a9e536b0",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.16/cue-desk-rehearsal-1.0.0-beta.16.html"
+      "file": "cue-desk-rehearsal-1.0.0-beta.17.html",
+      "size": 4156471,
+      "sha256": "e94fc1b96fb1a76de2eb57eadd507ab7739fb988f38568849ae825c1c59a87b6",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.17/cue-desk-rehearsal-1.0.0-beta.17.html"
     }
   ],
   "signature": {
     "keyId": "38852c864ac9223e",
-    "sig": "y2ebVsHTiNCe18BnNxf6tFeflj2p7Jnx7EKke92sD79neCuputOkbdV1IX6j3jB4LpQEzAh9DTW11+QfIpZyCA=="
+    "sig": "f9/KI95nMx6bEBiXz80xtRwt8h419RDIUnFVYJG31tCouiVbcOwD9w4syPG7BbiEbBMkTC7Pk2rYFdSJlT5ABA=="
   }
 }

@@ -4,6 +4,24 @@ What changed in each version of Cue Desk, newest first. Format: [Keep a Changelo
 versions: [Semantic Versioning 2.0.0](https://semver.org/) (MAJOR.MINOR.PATCH: a new MAJOR changes something you
 rely on, a new MINOR adds features, a new PATCH fixes things).
 
+## [1.0.0-beta.17] - 2026-12-23
+
+### Changed
+- Audio panel: New GO at the caret and New GO at the playhead (right-click a clip, an empty lane or the ruler) now place a GO, with a dashed flag and a + on every clip it crosses. Click each + to say what that clip does; all of them are on the one GO. Drag the flag to move it, right-click it or press Delete to remove it. Undo covers it.
+- The music folder is linked per project: another show no longer gets this show's files filed under its cue numbers. A project that already plays files from a folder keeps its link.
+
+### Fixed
+- Jumping to a line right after the window opened or changed size no longer throws the script back to where it was.
+- Audio panel: the right-click menu opens at once. In a show with many cues it took from one to six seconds.
+- Audio panel: Loaded audio has one row per track, its newest export. Not filed lists the tracks no cue plays that are in the music folder now, or that you loaded. Old exports, second formats and files deleted from the folder no longer pile up there. Files waiting in the folder can be dragged from the list to a clip.
+- Load audio and the music folder file a track with the cue that plays it, by its name, before they look at the number. With two cues playing "M21 - Opening Theme" and "M21 - Opening Theme (PIANO)", newer exports of both went to the cue numbered M21, and only the last one was used.
+- Another piece with the same number no longer takes a cue's place by itself. Load audio asks; the music folder leaves it in Loaded audio and says so.
+- A file replaced by a newer export is replaced wherever it plays, also on a cue's second clip or after a synced switch. The new file used to take over the cue's first clip.
+- A file called M14.1 or M14a is no longer filed under M14, and a number typed with a Greek letter that looks like a Latin one (Μ15) is recognised.
+- When a WAV and an MP3 of the same mix are there, only the newest is loaded.
+- The music folder waits until an export is finished before it loads it, and a load you undo stays undone after a restart.
+- Putting missing audio back no longer changes which version a cue plays.
+
 ## [1.0.0-beta.16] - 2026-12-23
 
 ### Added
