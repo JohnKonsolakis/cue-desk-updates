@@ -4,6 +4,29 @@ What changed in each version of Cue Desk, newest first. Format: [Keep a Changelo
 versions: [Semantic Versioning 2.0.0](https://semver.org/) (MAJOR.MINOR.PATCH: a new MAJOR changes something you
 rely on, a new MINOR adds features, a new PATCH fixes things).
 
+## [1.0.0-beta.18] - 2026-12-25
+
+### Added
+- **Settings › Stage set-up**: the picture, zones and characters of the show can be set up from Settings too, as well as from the Stage panel.
+- Cropping the stage picture: "Keep zones and characters where they are on the picture" moves them with the new crop, so they stay on their spots. The zones show on the picture while you crop.
+
+### Changed
+- With the Stage panel open, clicking a cue or SFX brings the Audio panel to the front with it, as clicking a staging square already brings the Stage panel.
+- The top bar makes room as the window narrows: words give way to icons, so everything stays on one row and the show's name stays readable. The Audio Panel icon is now a waveform.
+- Waveforms appear at once when you open the Audio panel or choose another cue. Each file's waveform is worked out once and remembered; its sound loads behind it.
+- **Settings** opens one tab at a time instead of one long page to scroll, with a new **Stage** tab for how the staging looks. Search still looks through all of them.
+- Stage set-up snaps while you drag: edges and middles catch the nearest line, the centre lines catch first and always show, also for the crop frame.
+
+### Fixed
+- Switching between the Stage and Audio panels: the new one takes the old one's place in one smooth move. They used to slide over each other.
+- With a stage picture loaded, opening the Stage panel no longer freezes for a moment, and moving a character no longer loads the picture again.
+- Cropping the stage picture: Use this crop and the other buttons stand in front, no longer dimmed like the background.
+- Audio panel: a GO you place and give a start to shows its right number on the ruler straight away, the same as on the clip. It showed the cue's first GO until Apply.
+- Audio panel: what you put on one GO stays on one GO, also when two cues share it. Apply, and Move to (copy) with changes not applied yet, could split it in two at the same moment.
+- Audio panel: GO, clicking a GO's flag, dragging a GO that crosses many clips and Move to (copy) respond at once. In a big show they took seconds.
+- **Stage**: a large stage picture no longer slows a show with many moves. The pictures beside the script are drawn from one small copy; the picture you loaded is kept as it is.
+- Adding or removing a GO in a big show redraws the script and the timeline faster.
+
 ## [1.0.0-beta.17] - 2026-12-23
 
 ### Changed

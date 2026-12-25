@@ -1,33 +1,33 @@
 {
   "schema": 1,
   "product": "cue-desk",
-  "version": "1.0.0-beta.17",
+  "version": "1.0.0-beta.18",
   "channel": "beta",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "minShell": "1.0.0-beta.3",
-  "notes": "### Changed\n- Audio panel: New GO at the caret and New GO at the playhead (right-click a clip, an empty lane or the ruler) now place a GO, with a dashed flag and a + on every clip it crosses. Click each + to say what that clip does; all of them are on the one GO. Drag the flag to move it, right-click it or press Delete to remove it. Undo covers it.\n- The music folder is linked per project: another show no longer gets this show's files filed under its cue numbers. A project that already plays files from a folder keeps its link.\n\n### Fixed\n- Jumping to a line right after the window opened or changed size no longer throws the script back to where it was.\n- Audio panel: the right-click menu opens at once. In a show with many cues it took from one to six seconds.\n- Audio panel: Loaded audio has one row per track, its newest export. Not filed lists the tracks no cue plays that are in the music folder now, or that you loaded. Old exports, second formats and files deleted from the folder no longer pile up there. Files waiting in the folder can be dragged from the list to a clip.\n- Load audio and the music folder file a track with the cue that plays it, by its name, before they look at the number. With two cues playing \"M21 - Opening Theme\" and \"M21 - Opening Theme (PIANO)\", newer exports of both went to the cue numbered M21, and only the last one was used.\n- Another piece with the same number no longer takes a cue's place by itself. Load audio asks; the music folder leaves it in Loaded audio and says so.\n- A file replaced by a newer export is replaced wherever it plays, also on a cue's second clip or after a synced switch. The new file used to take over the cue's first clip.\n- A file called M14.1 or M14a is no longer filed under M14, and a number typed with a Greek letter that looks like a Latin one (Μ15) is recognised.\n- When a WAV and an MP3 of the same mix are there, only the newest is loaded.\n- The music folder waits until an export is finished before it loads it, and a load you undo stays undone after a restart.\n- Putting missing audio back no longer changes which version a cue plays.",
+  "notes": "### Added\n- **Settings › Stage set-up**: the picture, zones and characters of the show can be set up from Settings too, as well as from the Stage panel.\n- Cropping the stage picture: \"Keep zones and characters where they are on the picture\" moves them with the new crop, so they stay on their spots. The zones show on the picture while you crop.\n\n### Changed\n- With the Stage panel open, clicking a cue or SFX brings the Audio panel to the front with it, as clicking a staging square already brings the Stage panel.\n- The top bar makes room as the window narrows: words give way to icons, so everything stays on one row and the show's name stays readable. The Audio Panel icon is now a waveform.\n- Waveforms appear at once when you open the Audio panel or choose another cue. Each file's waveform is worked out once and remembered; its sound loads behind it.\n- **Settings** opens one tab at a time instead of one long page to scroll, with a new **Stage** tab for how the staging looks. Search still looks through all of them.\n- Stage set-up snaps while you drag: edges and middles catch the nearest line, the centre lines catch first and always show, also for the crop frame.\n\n### Fixed\n- Switching between the Stage and Audio panels: the new one takes the old one's place in one smooth move. They used to slide over each other.\n- With a stage picture loaded, opening the Stage panel no longer freezes for a moment, and moving a character no longer loads the picture again.\n- Cropping the stage picture: Use this crop and the other buttons stand in front, no longer dimmed like the background.\n- Audio panel: a GO you place and give a start to shows its right number on the ruler straight away, the same as on the clip. It showed the cue's first GO until Apply.\n- Audio panel: what you put on one GO stays on one GO, also when two cues share it. Apply, and Move to (copy) with changes not applied yet, could split it in two at the same moment.\n- Audio panel: GO, clicking a GO's flag, dragging a GO that crosses many clips and Move to (copy) respond at once. In a big show they took seconds.\n- **Stage**: a large stage picture no longer slows a show with many moves. The pictures beside the script are drawn from one small copy; the picture you loaded is kept as it is.\n- Adding or removing a GO in a big show redraws the script and the timeline faster.",
   "app": {
-    "file": "cue-desk-1.0.0-beta.17.html",
-    "size": 6478929,
-    "sha256": "14834df6397546d105e33d3aae6c83322706f7b42d4fa829a20b736c7b58da31",
-    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.17/cue-desk-1.0.0-beta.17.html"
+    "file": "cue-desk-1.0.0-beta.18.html",
+    "size": 6512670,
+    "sha256": "a3641f1f6f085acd65163d20eeadeec367b321584f248f8f02cfd998c7b26fe0",
+    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.18/cue-desk-1.0.0-beta.18.html"
   },
   "files": [
     {
-      "file": "cue-desk-1.0.0-beta.17.html",
-      "size": 6478929,
-      "sha256": "14834df6397546d105e33d3aae6c83322706f7b42d4fa829a20b736c7b58da31",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.17/cue-desk-1.0.0-beta.17.html"
+      "file": "cue-desk-1.0.0-beta.18.html",
+      "size": 6512670,
+      "sha256": "a3641f1f6f085acd65163d20eeadeec367b321584f248f8f02cfd998c7b26fe0",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.18/cue-desk-1.0.0-beta.18.html"
     },
     {
-      "file": "cue-desk-rehearsal-1.0.0-beta.17.html",
-      "size": 4156471,
-      "sha256": "e94fc1b96fb1a76de2eb57eadd507ab7739fb988f38568849ae825c1c59a87b6",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.17/cue-desk-rehearsal-1.0.0-beta.17.html"
+      "file": "cue-desk-rehearsal-1.0.0-beta.18.html",
+      "size": 4190212,
+      "sha256": "bc178fe2600498a4a15e56b31f6ae4d41b728955dccc8388ae79ec8aab62dfd7",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.18/cue-desk-rehearsal-1.0.0-beta.18.html"
     }
   ],
   "signature": {
     "keyId": "38852c864ac9223e",
-    "sig": "f9/KI95nMx6bEBiXz80xtRwt8h419RDIUnFVYJG31tCouiVbcOwD9w4syPG7BbiEbBMkTC7Pk2rYFdSJlT5ABA=="
+    "sig": "nqAsrFL3++4m1GxxiL+z27bfnkYm9w2JVN3CMREPo0GGuBuiRBnQcxQueQYY1gWEXEjnqTEtg/iqKXn475I5Cg=="
   }
 }
