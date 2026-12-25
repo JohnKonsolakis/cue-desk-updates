@@ -4,6 +4,11 @@ What changed in each version of Cue Desk, newest first. Format: [Keep a Changelo
 versions: [Semantic Versioning 2.0.0](https://semver.org/) (MAJOR.MINOR.PATCH: a new MAJOR changes something you
 rely on, a new MINOR adds features, a new PATCH fixes things).
 
+## [1.0.0-beta.19] - 2026-12-25
+
+### Changed
+- Film and TV projects now stand on their own inside the app, separate from script projects, so film can grow without touching how scripts work. Nothing looks or works differently in this version, and your projects open as before.
+
 ## [1.0.0-beta.18] - 2026-12-25
 
 ### Added

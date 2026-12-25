@@ -1,33 +1,33 @@
 {
   "schema": 1,
   "product": "cue-desk",
-  "version": "1.0.0-beta.18",
+  "version": "1.0.0-beta.19",
   "channel": "beta",
   "date": "2026-12-25",
   "minShell": "1.0.0-beta.3",
-  "notes": "### Added\n- **Settings › Stage set-up**: the picture, zones and characters of the show can be set up from Settings too, as well as from the Stage panel.\n- Cropping the stage picture: \"Keep zones and characters where they are on the picture\" moves them with the new crop, so they stay on their spots. The zones show on the picture while you crop.\n\n### Changed\n- With the Stage panel open, clicking a cue or SFX brings the Audio panel to the front with it, as clicking a staging square already brings the Stage panel.\n- The top bar makes room as the window narrows: words give way to icons, so everything stays on one row and the show's name stays readable. The Audio Panel icon is now a waveform.\n- Waveforms appear at once when you open the Audio panel or choose another cue. Each file's waveform is worked out once and remembered; its sound loads behind it.\n- **Settings** opens one tab at a time instead of one long page to scroll, with a new **Stage** tab for how the staging looks. Search still looks through all of them.\n- Stage set-up snaps while you drag: edges and middles catch the nearest line, the centre lines catch first and always show, also for the crop frame.\n\n### Fixed\n- Switching between the Stage and Audio panels: the new one takes the old one's place in one smooth move. They used to slide over each other.\n- With a stage picture loaded, opening the Stage panel no longer freezes for a moment, and moving a character no longer loads the picture again.\n- Cropping the stage picture: Use this crop and the other buttons stand in front, no longer dimmed like the background.\n- Audio panel: a GO you place and give a start to shows its right number on the ruler straight away, the same as on the clip. It showed the cue's first GO until Apply.\n- Audio panel: what you put on one GO stays on one GO, also when two cues share it. Apply, and Move to (copy) with changes not applied yet, could split it in two at the same moment.\n- Audio panel: GO, clicking a GO's flag, dragging a GO that crosses many clips and Move to (copy) respond at once. In a big show they took seconds.\n- **Stage**: a large stage picture no longer slows a show with many moves. The pictures beside the script are drawn from one small copy; the picture you loaded is kept as it is.\n- Adding or removing a GO in a big show redraws the script and the timeline faster.",
+  "notes": "### Changed\n- Film and TV projects now stand on their own inside the app, separate from script projects, so film can grow without touching how scripts work. Nothing looks or works differently in this version, and your projects open as before.",
   "app": {
-    "file": "cue-desk-1.0.0-beta.18.html",
-    "size": 6512670,
-    "sha256": "a3641f1f6f085acd65163d20eeadeec367b321584f248f8f02cfd998c7b26fe0",
-    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.18/cue-desk-1.0.0-beta.18.html"
+    "file": "cue-desk-1.0.0-beta.19.html",
+    "size": 6520608,
+    "sha256": "b2d735e9ed76f235050a2780514ab8ebd0a1cfa09b8adf06d9f56437c9f8e9ca",
+    "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.19/cue-desk-1.0.0-beta.19.html"
   },
   "files": [
     {
-      "file": "cue-desk-1.0.0-beta.18.html",
-      "size": 6512670,
-      "sha256": "a3641f1f6f085acd65163d20eeadeec367b321584f248f8f02cfd998c7b26fe0",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.18/cue-desk-1.0.0-beta.18.html"
+      "file": "cue-desk-1.0.0-beta.19.html",
+      "size": 6520608,
+      "sha256": "b2d735e9ed76f235050a2780514ab8ebd0a1cfa09b8adf06d9f56437c9f8e9ca",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.19/cue-desk-1.0.0-beta.19.html"
     },
     {
-      "file": "cue-desk-rehearsal-1.0.0-beta.18.html",
-      "size": 4190212,
-      "sha256": "bc178fe2600498a4a15e56b31f6ae4d41b728955dccc8388ae79ec8aab62dfd7",
-      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.18/cue-desk-rehearsal-1.0.0-beta.18.html"
+      "file": "cue-desk-rehearsal-1.0.0-beta.19.html",
+      "size": 4198322,
+      "sha256": "4d6a05a87c77e856eb2950ba478231f5dd44c35d8e9174f4c81735d512b29c55",
+      "url": "https://github.com/JohnKonsolakis/cue-desk-updates/releases/download/v1.0.0-beta.19/cue-desk-rehearsal-1.0.0-beta.19.html"
     }
   ],
   "signature": {
     "keyId": "38852c864ac9223e",
-    "sig": "nqAsrFL3++4m1GxxiL+z27bfnkYm9w2JVN3CMREPo0GGuBuiRBnQcxQueQYY1gWEXEjnqTEtg/iqKXn475I5Cg=="
+    "sig": "mmjgryKYLfayHwoBlFh+rnP8OnMclFSjwczfdkJi2CREXWY5fayGbh3j2ATrLuyRyaLTDuGxfRT+kYnpnZCWCQ=="
   }
 }
